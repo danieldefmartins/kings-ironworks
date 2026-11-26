@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import NorthShoreClient from "./NorthShoreClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in North Shore, MA | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in North Shore, MA",
   description:
     "North Shore MA's premier ironwork specialists. Custom staircases, railings, gates, fencing, and structural steel. Serving Salem, Beverly, Peabody, Danvers, Marblehead, and all of North Shore. Call (617) 404-2589.",
   keywords:

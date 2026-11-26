@@ -58,7 +58,7 @@ export const heroSlides = [
     title: "Juliet Balconies",
     subtitle: "Elegance Meets Safety",
     description: "Add European charm to any window or door. Custom-designed Juliet balconies in ornamental, modern, and classic styles. Code-compliant and built to last a lifetime.",
-    link: "/juliet-balcony",
+    link: "/portfolio/juliet-balconies",
     objectPosition: "center center",
   },
   {

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ConnecticutClient from "./ConnecticutClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in Connecticut | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in Connecticut",
   description:
     "Connecticut's trusted ironwork specialists. Custom gates, railings, fire escapes, and historic restoration. Serving Hartford, New Haven, Stamford, and all of CT. Call +1 860-740-4242",
   keywords:

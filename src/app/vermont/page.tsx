@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import VermontClient from "./VermontClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in Vermont | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in Vermont",
   description:
     "Vermont's trusted ironwork specialists. Custom gates, railings, fire escapes, and historic restoration. Serving Burlington, Montpelier, Rutland, and all of VT. Call +1 860-740-4242",
   keywords:

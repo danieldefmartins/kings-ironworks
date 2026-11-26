@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import CapeCodeClient from "./CapeCodeClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in Cape Cod, MA | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in Cape Cod, MA",
   description:
     "Cape Cod's premier ironwork specialists. Licensed fire escape installation, custom gates, railings, and historic restoration. Serving all of Cape Cod and the Islands. Call +1 508-955-5006",
   keywords:

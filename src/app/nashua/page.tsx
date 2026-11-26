@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import NashuaClient from "./NashuaClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in Nashua, NH | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in Nashua, NH",
   description:
     "Nashua NH's trusted ironwork specialists. Custom staircases, railings, gates, fencing, and structural steel. Serving Hudson, Merrimack, Milford, Amherst, and surrounding areas. Call +1 603-691-3012.",
   keywords:

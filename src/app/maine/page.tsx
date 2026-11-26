@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import MaineClient from "./MaineClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in Maine | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in Maine",
   description:
     "Maine's trusted ironwork specialists. Custom gates, railings, fire escapes, and historic restoration. Serving Portland, Bangor, Augusta, and all of Maine. Call +1 207-503-4700",
   keywords:

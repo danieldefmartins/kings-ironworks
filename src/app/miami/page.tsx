@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import MiamiClient from "./MiamiClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in Miami, FL | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in Miami, FL",
   description:
     "South Florida's trusted ironwork specialists. Hurricane-rated gates, railings, fire escapes, and custom fabrication. Serving Miami-Dade and Broward Counties. Call +1 754-240-0082",
   keywords:

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import EverettClient from "./EverettClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in Everett, MA | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in Everett, MA",
   description:
     "Everett MA — home of King Iron Works headquarters and fabrication shop. Custom staircases, railings, gates, fencing, and structural steel. Serving Malden, Medford, Somerville, Chelsea, and surrounding areas. Call (617) 404-2589.",
   keywords:

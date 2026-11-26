@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LowellClient from "./LowellClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in Lowell, MA | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in Lowell, MA",
   description:
     "Lowell MA's trusted ironwork specialists. Custom staircases, railings, gates, fencing, and structural steel. Serving Chelmsford, Dracut, Tewksbury, Billerica, and surrounding areas. Call (617) 404-2589.",
   keywords:

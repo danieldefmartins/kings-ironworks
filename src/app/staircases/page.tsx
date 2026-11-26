@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import StaircaseHubClient from "@/components/StaircaseHubClient";
 
 export const metadata: Metadata = {
-  title: "Custom Staircases — Design Your Dream Staircase | King Iron Works",
+  title: "Custom Staircases — Design Your Dream Staircase",
   description:
     "Design your dream staircase with King Iron Works. Choose from curved, floating cantilever, mono-stringer, spiral, traditional, and L-shaped structures. 20+ years of master craftsmanship in New England.",
   alternates: {

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import NewHampshireClient from "./NewHampshireClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in New Hampshire | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in New Hampshire",
   description:
     "New Hampshire's trusted ironwork specialists. Custom gates, railings, fire escapes, and structural steel. Serving Manchester, Nashua, Concord, and all of NH. Call +1 603-691-3012",
   keywords:

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ManchesterNHClient from "./ManchesterNHClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in Manchester, NH | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in Manchester, NH",
   description:
     "Manchester NH's trusted ironwork specialists. Custom staircases, railings, gates, fencing, and structural steel. Serving Bedford, Goffstown, Hooksett, Derry, Londonderry, and surrounding areas. Call +1 603-691-3012.",
   keywords:

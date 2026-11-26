@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import NewYorkClient from "./NewYorkClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in New York | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in New York",
   description:
     "New York's trusted ironwork specialists. Fire escapes, structural steel, custom fabrication, and building restoration. Serving NYC, Long Island, and all of NY. Call +1 917-809-6492",
   keywords:

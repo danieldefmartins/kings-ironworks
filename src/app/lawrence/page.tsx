@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LawrenceClient from "./LawrenceClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in Lawrence, MA | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in Lawrence, MA",
   description:
     "Lawrence MA's trusted ironwork specialists. Custom staircases, railings, gates, fencing, and structural steel. Serving Methuen, Andover, North Andover, Haverhill, and surrounding areas. Call (617) 404-2589.",
   keywords:

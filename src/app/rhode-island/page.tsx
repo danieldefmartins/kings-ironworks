@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import RhodeIslandClient from "./RhodeIslandClient";
 
 export const metadata: Metadata = {
-  title: "Custom Ironwork & Fire Escapes in Rhode Island | King Iron Works",
+  title: "Custom Ironwork & Fire Escapes in Rhode Island",
   description:
     "Rhode Island's premier ironwork specialists. Custom gates, railings, fire escapes, and historic restoration. Serving Providence, Newport, and all of RI. Call +1 401-535-7979",
   keywords:
