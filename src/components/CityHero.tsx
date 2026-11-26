@@ -28,8 +28,8 @@ const heroSlides = [
     alt: "Floating cantilever staircase — gravity-defying engineering and design",
   },
   {
-    desktop: "/images/portfolio-organized/Staircases/Grand-Ornamental/king-iron-works-staircase-grand-project2-hero.jpg",
-    mobile: "/images/portfolio-organized/Staircases/Grand-Ornamental/king-iron-works-staircase-grand-project2-hero.jpg",
+    desktop: "/images/hero/king-iron-works-staircase-grand-project2-hero.webp",
+    mobile: "/images/hero/king-iron-works-staircase-grand-project2-hero.webp",
     alt: "Grand curved staircase with ornate medallion scrollwork and crystal chandelier",
   },
   {
@@ -94,6 +94,7 @@ export default function CityHero({ cityName, stateName, tagline }: CityHeroProps
                     alt={slide.alt}
                     className="w-full h-full object-cover"
                     loading={i === 0 ? "eager" : "lazy"}
+                    fetchPriority={i === 0 ? "high" : "low"}
                   />
                 </picture>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-black/5" />

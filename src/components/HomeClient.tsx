@@ -11,42 +11,42 @@ import HeroCarousel from "@/components/HeroCarousel";
 const featuredWork = [
   {
     image:
-      "/images/portfolio-organized/Staircases/Grand-Ornamental/king-iron-works-staircase-grand-project2-hero.jpg",
+      "/images/home/king-iron-works-staircase-grand-project2-hero.webp",
     title: "Grand Ornamental Staircase",
     category: "Staircases",
     link: "/portfolio/staircases",
   },
   {
     image:
-      "/images/portfolio-organized/Railings/Interior-Railing/king-iron-works-interior-railing-1.jpg",
+      "/images/home/king-iron-works-interior-railing-1.webp",
     title: "Modern Farmhouse Railing",
     category: "Railings",
     link: "/portfolio/railings",
   },
   {
     image:
-      "/images/portfolio-organized/Gates/king-iron-works-gate-ornamental-black-gold-scrollwork.jpg",
+      "/images/home/king-iron-works-gate-ornamental-black-gold-scrollwork.webp",
     title: "Ornamental Entry Gate",
     category: "Gates",
     link: "/portfolio/gates",
   },
   {
     image:
-      "/images/portfolio-organized/Fire-Escape/king-iron-works-fire-escape-website-VrmKyMuo.jpg",
+      "/images/home/king-iron-works-fire-escape-website-VrmKyMuo.webp",
     title: "Fire Escape System",
     category: "Fire Escapes",
     link: "/portfolio/fire-escapes",
   },
   {
     image:
-      "/images/portfolio-organized/Balcony/king-iron-works-balcony-ornamental-boston-brick.jpg",
+      "/images/home/king-iron-works-balcony-ornamental-boston-brick.webp",
     title: "Boston Balcony Railing",
     category: "Balconies",
     link: "/portfolio/balconies",
   },
   {
     image:
-      "/images/portfolio-organized/Structural-Steel/king-iron-works-structural-steel-10.jpg",
+      "/images/home/king-iron-works-structural-steel-10.webp",
     title: "Commercial Steel Fabrication",
     category: "Structural Steel",
     link: "/portfolio/structural-steel",
@@ -86,35 +86,35 @@ export default function HomeClient() {
                 title: "Interior Railings",
                 desc: "Custom staircase railings, balustrades, and handrails for homes and commercial spaces",
                 image:
-                  "/images/portfolio-organized/Railings/Interior-Railing/king-iron-works-interior-railing-grid-pattern.jpg",
+                  "/images/home/king-iron-works-interior-railing-grid-pattern.webp",
                 link: "/interior-railing",
               },
               {
                 title: "Exterior Railings",
                 desc: "Weather-resistant porch, deck, and balcony railings built for New England",
                 image:
-                  "/images/portfolio-organized/Railings/Exterior-Railing/king-iron-works-exterior-railing-8.jpg",
+                  "/images/home/king-iron-works-exterior-railing-8.webp",
                 link: "/exterior-railing",
               },
               {
                 title: "Gates",
                 desc: "Entry gates, driveway gates, garden gates, and security gates with optional automation",
                 image:
-                  "/images/portfolio-organized/Gates/king-iron-works-gate-21.jpg",
+                  "/images/home/king-iron-works-gate-21.webp",
                 link: "/gate",
               },
               {
                 title: "Fire Escapes",
                 desc: "Licensed MA installer — new installation, repair, inspection, and certification",
                 image:
-                  "/images/portfolio-organized/Fire-Escape/fire_escape_magazine_16x9.jpg",
+                  "/images/home/fire_escape_magazine_16x9.webp",
                 link: "/fire-escape",
               },
               {
                 title: "Structural Steel",
                 desc: "I-beams, mezzanines, support columns, and commercial steel fabrication",
                 image:
-                  "/images/portfolio-organized/Structural-Steel/king-iron-works-structural-steel-20.jpg",
+                  "/images/home/king-iron-works-structural-steel-20.webp",
                 link: "/structural-steel",
               },
               {
@@ -228,14 +228,14 @@ export default function HomeClient() {
                 title: "The Peacock Masterpiece",
                 desc: "1,200 hours of hand-forged peacock scrollwork with gold leaf accents",
                 image:
-                  "/images/portfolio-organized/Staircases/Curved/Project 2/king-iron-works-staircase-curved-project1-hero.jpg",
+                  "/images/home/king-iron-works-staircase-curved-project1-hero.webp",
                 link: "/projects/peacock-masterpiece",
               },
               {
                 title: "The Medallion Scrollwork",
                 desc: "800 hours of ornamental medallion panels with gold-leaf rosettes",
                 image:
-                  "/images/portfolio-organized/Staircases/Curved/Project 1/king-iron-works-staircase-website-425.jpg",
+                  "/images/home/king-iron-works-staircase-website-425.webp",
                 link: "/projects/medallion-scrollwork",
               },
             ].map((project, i) => (

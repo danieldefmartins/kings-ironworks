@@ -16,8 +16,8 @@ import type { CarouselApi } from "@/components/ui/carousel";
 
 export const heroSlides = [
   {
-    desktop: "/images/carousel/staircase-grand-16x9.jpg",
-    mobile: "/images/portfolio-organized/Staircases/Grand-Ornamental/king-iron-works-staircase-grand-project2-hero.jpg",
+    desktop: "/images/hero/staircase-grand-16x9.webp",
+    mobile: "/images/hero/king-iron-works-staircase-grand-project2-hero.webp",
     alt: "Grand ornamental staircase — 25+ years of master craftsmanship",
     title: "Custom Staircases",
     subtitle: "25+ Years of Master Craftsmanship",
@@ -25,8 +25,8 @@ export const heroSlides = [
     link: "/portfolio/staircases",
   },
   {
-    desktop: "/images/carousel/staircase-curved-16x9.jpg",
-    mobile: "/images/portfolio-organized/Staircases/Curved/Project 2/king-iron-works-staircase-curved-ornamental-completed.jpg",
+    desktop: "/images/hero/staircase-curved-16x9.webp",
+    mobile: "/images/hero/king-iron-works-staircase-curved-ornamental-completed.webp",
     alt: "Curved ornamental iron staircase with gold leaf accents",
     title: "We Make Steel Dance.",
     subtitle: "1,000+ Projects Completed",
@@ -34,8 +34,8 @@ export const heroSlides = [
     link: "/portfolio/staircases",
   },
   {
-    desktop: "/images/carousel/exterior-staircase-16x9.jpg",
-    mobile: "/images/portfolio-organized/Staircases/Exterior-Entry/sm/king-iron-works-staircase-exterior-porcelain-treads-twin-run.jpg",
+    desktop: "/images/hero/exterior-staircase-16x9.webp",
+    mobile: "/images/hero/king-iron-works-staircase-exterior-porcelain-treads-twin-run.webp",
     alt: "Floating exterior steel staircase with porcelain treads and horizontal bar railing",
     title: "Floating Exterior Staircases",
     subtitle: "Porcelain · Wood · Concrete · Grating",
@@ -43,8 +43,8 @@ export const heroSlides = [
     link: "/floating-exterior-staircase",
   },
   {
-    desktop: "/images/carousel/structural-steel-16x9.jpg",
-    mobile: "/images/portfolio-organized/Structural-Steel/king-iron-works-structural-steel-33.jpg",
+    desktop: "/images/hero/structural-steel-16x9.webp",
+    mobile: "/images/hero/king-iron-works-structural-steel-33.webp",
     alt: "Structural steel fabrication and erection — commercial and residential",
     title: "Structural Steel",
     subtitle: "Commercial & Residential",
@@ -52,8 +52,8 @@ export const heroSlides = [
     link: "/structural-steel",
   },
   {
-    desktop: "/images/carousel/juliet-balcony-16x9.jpg",
-    mobile: "/images/portfolio-organized/Juliet-Balcony/king-iron-works-juliet-balcony-17.jpg",
+    desktop: "/images/hero/juliet-balcony-16x9.webp",
+    mobile: "/images/hero/king-iron-works-juliet-balcony-17.webp",
     alt: "Custom Juliet balcony railing — elegant iron design",
     title: "Juliet Balconies",
     subtitle: "Elegance Meets Safety",
@@ -62,8 +62,8 @@ export const heroSlides = [
     objectPosition: "center center",
   },
   {
-    desktop: "/images/carousel/exterior-railing-16x9.jpg",
-    mobile: "/images/portfolio-organized/Railings/Exterior-Railing/king-iron-works-exterior-railing-project-9.jpg",
+    desktop: "/images/hero/exterior-railing-16x9.webp",
+    mobile: "/images/hero/king-iron-works-exterior-railing-project-9.webp",
     alt: "Custom exterior iron railing — built to withstand any weather",
     title: "Exterior Railings",
     subtitle: "Built for New England Weather",
@@ -71,8 +71,8 @@ export const heroSlides = [
     link: "/exterior-railing",
   },
   {
-    desktop: "/images/carousel/exterior-railing-modern-16x9.jpg",
-    mobile: "/images/portfolio-organized/Railings/Exterior-Railing/king-iron-works-exterior-railing-hor-bar-balcony-modern-1.jpg",
+    desktop: "/images/hero/exterior-railing-modern-16x9.webp",
+    mobile: "/images/hero/king-iron-works-exterior-railing-hor-bar-balcony-modern-1.webp",
     alt: "Modern horizontal bar balcony railing — sleek contemporary design",
     title: "Modern Railings",
     subtitle: "Contemporary Design",
@@ -80,8 +80,8 @@ export const heroSlides = [
     link: "/exterior-railing",
   },
   {
-    desktop: "/images/carousel/interior-railing-27-16x9.jpg",
-    mobile: "/images/portfolio-organized/Railings/Interior-Railing/king-iron-works-interior-railing-27.jpg",
+    desktop: "/images/hero/interior-railing-27-16x9.webp",
+    mobile: "/images/hero/king-iron-works-interior-railing-27.webp",
     alt: "Luxury interior iron railing — the detail guests notice first",
     title: "Interior Railings",
     subtitle: "The Detail Guests Notice First",
@@ -89,8 +89,8 @@ export const heroSlides = [
     link: "/interior-railing",
   },
   {
-    desktop: "/images/carousel/interior-railing-32-16x9.jpg",
-    mobile: "/images/portfolio-organized/Railings/Interior-Railing/king-iron-works-interior-railing-32.jpg",
+    desktop: "/images/hero/interior-railing-32-16x9.webp",
+    mobile: "/images/hero/king-iron-works-interior-railing-32.webp",
     alt: "Custom interior railing with ornamental scrollwork",
     title: "Modern Interior Railing",
     subtitle: "Handcrafted by Master Artisans",
@@ -98,8 +98,8 @@ export const heroSlides = [
     link: "/interior-railing",
   },
   {
-    desktop: "/images/carousel/interior-railing-6-16x9.jpg",
-    mobile: "/images/portfolio-organized/Railings/Interior-Railing/king-iron-works-interior-railing-6.jpg",
+    desktop: "/images/hero/interior-railing-6-16x9.webp",
+    mobile: "/images/hero/king-iron-works-interior-railing-6.webp",
     alt: "Custom iron railing — transitional style",
     title: "Iron Railings",
     subtitle: "The Perfect Touch",
@@ -107,8 +107,8 @@ export const heroSlides = [
     link: "/interior-railing",
   },
   {
-    desktop: "/images/carousel/deck-railing-16x9.jpg",
-    mobile: "/images/portfolio-organized/Railings/Deck-Railing/king-iron-works-deck-railing-project-4.jpg",
+    desktop: "/images/hero/deck-railing-16x9.webp",
+    mobile: "/images/hero/king-iron-works-deck-railing-project-4.webp",
     alt: "Custom deck railing — iron and wood combination",
     title: "Deck Railings",
     subtitle: "Iron + Wood Perfection",
@@ -116,8 +116,8 @@ export const heroSlides = [
     link: "/deck-railing",
   },
   {
-    desktop: "/images/carousel/spiral-staircase-16x9.jpg",
-    mobile: "/images/portfolio-organized/Staircases/Spiral/Interior Spiral/king-iron-works-exterior-railing-project-200.jpg",
+    desktop: "/images/hero/spiral-staircase-16x9.webp",
+    mobile: "/images/hero/king-iron-works-exterior-railing-project-200.webp",
     alt: "Custom spiral staircase — space-saving and stunning",
     title: "Spiral Staircases",
     subtitle: "Space-Saving Showpieces",
@@ -125,8 +125,8 @@ export const heroSlides = [
     link: "/portfolio/staircases",
   },
   {
-    desktop: "/images/carousel/fire-escape-16x9.jpg",
-    mobile: "/images/portfolio-organized/Fire-Escape/fire_escape_magazine_2x3.jpg",
+    desktop: "/images/hero/fire-escape-16x9.webp",
+    mobile: "/images/hero/fire_escape_magazine_2x3.webp",
     alt: "Fire escape installation and repair — code compliant, fully permitted",
     title: "Fire Escapes",
     subtitle: "Code Compliant · Fully Permitted",
@@ -196,6 +196,8 @@ export default function HeroCarousel({ cityName, stateName }: HeroCarouselProps)
                     className="w-full h-full object-cover"
                     style={slide.objectPosition ? { objectPosition: slide.objectPosition } : undefined}
                     loading={i === 0 ? "eager" : "lazy"}
+                    fetchPriority={i === 0 ? "high" : "low"}
+                    decoding={i === 0 ? "sync" : "async"}
                   />
                 </picture>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-black/5" />
