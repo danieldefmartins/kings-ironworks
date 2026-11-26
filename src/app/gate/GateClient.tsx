@@ -7,6 +7,7 @@ import { Card } from "@/components/ui/card";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Shield, Clock, Award, Phone, Wrench, Lock, DoorOpen } from "lucide-react";
 import GHLFormPlaceholder from "@/components/GHLFormPlaceholder";
+import { GATE_FAQS } from "./gate-faqs";
 
 export default function GateClient() {
   return (
@@ -18,7 +19,7 @@ export default function GateClient() {
         <div className="container relative z-10">
           <div className="max-w-4xl">
             <div className="inline-block px-4 py-2 bg-accent text-accent-foreground text-sm font-display font-bold tracking-wider mb-6">HAND-CRAFTED IRONWORK</div>
-            <h1 className="text-display text-3xl md:text-7xl lg:text-8xl mb-4 md:mb-6 leading-tight">CUSTOM IRON GATE DESIGN & FABRICATION</h1>
+            <h1 className="text-display text-3xl md:text-7xl lg:text-8xl mb-4 md:mb-6 leading-tight">CUSTOM IRON & DRIVEWAY GATES</h1>
             <p className="text-base md:text-2xl text-sidebar-foreground/90 mb-6 md:mb-8 max-w-3xl leading-relaxed">
               Make a statement with a hand-forged iron gate built to your exact specifications.
               From grand driveway entrances to elegant garden gates, every piece is custom
@@ -85,11 +86,58 @@ export default function GateClient() {
         </div>
       </section>
 
+      <section className="bg-background py-20 md:py-24">
+        <div className="container">
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-display text-3xl md:text-5xl mb-6">PLANNING A DRIVEWAY GATE</h2>
+            <p className="text-muted-foreground text-base md:text-lg leading-relaxed mb-8">
+              Most gates we&apos;re called to fix weren&apos;t badly made. They were built for the wrong opening.
+              These are the decisions that keep a gate closing cleanly after ten New England winters.
+            </p>
+            <div className="space-y-8">
+              <div>
+                <h3 className="text-heading text-xl md:text-2xl mb-2">Swing or slide</h3>
+                <p className="text-muted-foreground leading-relaxed">Swing gates need a clear, level arc. Sliding gates need straight run-back room along the fence but handle slopes and short driveways that meet the street. We measure the driveway before we draw the gate.</p>
+              </div>
+              <div>
+                <h3 className="text-heading text-xl md:text-2xl mb-2">Posts below the frost line</h3>
+                <p className="text-muted-foreground leading-relaxed">A driveway gate hangs its whole weight off one hinge post. Posts and footings are sized for the leaf, and set below frost (often about 48 inches in Massachusetts; your town sets the depth) so the gate doesn&apos;t sag after the ground freezes.</p>
+              </div>
+              <div>
+                <h3 className="text-heading text-xl md:text-2xl mb-2">A finish that survives road salt</h3>
+                <p className="text-muted-foreground leading-relaxed">Galvanized steel under powder coat or paint lasts longest near salted roads and the coast. Ask any fabricator exactly which finish a quote includes.</p>
+              </div>
+              <div>
+                <h3 className="text-heading text-xl md:text-2xl mb-2">Ready for an opener</h3>
+                <p className="text-muted-foreground leading-relaxed">If you might automate, we build the frame and hinges for it and you run a conduit to the post before paving. Keypads, remotes and intercoms can come later.</p>
+              </div>
+            </div>
+            <p className="mt-8 text-muted-foreground">
+              More detail in our{" "}
+              <Link href="/blog/custom-driveway-gate-planning-massachusetts" className="text-accent font-semibold hover:underline">driveway gate planning guide</Link>.
+            </p>
+
+            <h2 className="text-display text-3xl md:text-4xl mt-16 mb-6">GATE QUESTIONS</h2>
+            <div className="divide-y divide-border border-y border-border">
+              {GATE_FAQS.map((f) => (
+                <details key={f.q} className="group py-4">
+                  <summary className="cursor-pointer list-none flex items-start justify-between gap-4 font-semibold text-foreground min-h-11">
+                    <span>{f.q}</span>
+                    <span aria-hidden="true" className="text-accent text-xl leading-none transition-transform group-open:rotate-45">+</span>
+                  </summary>
+                  <p className="mt-2 text-muted-foreground leading-relaxed">{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="bg-sidebar text-sidebar-foreground py-24">
         <div className="container">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-display text-4xl md:text-5xl mb-6">GET YOUR FREE GATE QUOTE</h2>
-            <p className="text-xl text-sidebar-foreground/80 mb-8">Free design consultation, on-site measurements, and competitive pricing. Serving Boston, Cambridge, Somerville, and all of Massachusetts.</p>
+            <p className="text-xl text-sidebar-foreground/80 mb-8">Free design consultation, on-site measurements, and competitive pricing. Serving Boston, Cambridge, Somerville, Worcester County and all of Massachusetts.</p>
             <div className="max-w-2xl mx-auto mt-8"><GHLFormPlaceholder service="Custom Gate" /></div>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8">
               <Link href="/contact"><Button size="lg" className="bg-accent hover:bg-accent/90 text-lg px-8 py-6">REQUEST FREE QUOTE <ArrowRight className="ml-2 w-5 h-5" /></Button></Link>

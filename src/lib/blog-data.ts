@@ -1,3 +1,5 @@
+import { POSTS_1126 } from "./blog-data-1126";
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -8,6 +10,8 @@ export interface BlogPost {
   publishedDate: string;
   readTime: string;
   tags: string[];
+  /** Optional Q&A shown as FAQPage structured data. */
+  faqs?: { q: string; a: string }[];
 }
 
 export const BLOG_CATEGORIES = [
@@ -21,6 +25,7 @@ export const BLOG_CATEGORIES = [
 const IMG_BASE = "/images";
 
 export const BLOG_POSTS: BlogPost[] = [
+  ...POSTS_1126,
   {
     slug: "massachusetts-fire-escape-inspection-requirements-2026",
     title:

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import GateClient from "./GateClient";
+import { GATE_FAQS } from "./gate-faqs";
 
 export const metadata: Metadata = {
-  title: "Custom Iron Gate Design & Fabrication | Boston MA",
+  title: "Custom Iron & Driveway Gates in Massachusetts",
   description:
-    "Hand-forged iron gates: driveway, pedestrian, garden & automated systems. 500+ gates fabricated. Custom designs in our Everett, MA shop. Call (617) 404-2589.",
+    "Custom iron driveway, garden and pedestrian gates, swing or sliding, manual or automated, built in our Everett, MA shop. Boston to Worcester County. Call (617) 404-2589.",
   alternates: { canonical: "https://kingsironworks.com/gate" },
   openGraph: {
     title: "Custom Iron Gate Design & Fabrication | King Iron Works",
@@ -14,6 +15,17 @@ export const metadata: Metadata = {
   },
 };
 
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: GATE_FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+
 export default function GatePage() {
-  return <GateClient />;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+      <GateClient />
+    </>
+  );
 }

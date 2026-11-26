@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
 import { SMS_NOTICE_TEXT } from "@/lib/crm360";
 
 
@@ -34,13 +34,31 @@ const SOURCES = [
   "Other",
 ];
 
-export default function GHLForm() {
+/** Map a page's service name to the closest option in the "What do you need?" list. */
+export function matchServiceType(service?: string): string {
+  if (!service) return "";
+  const s = service.toLowerCase();
+  if (s.includes("fire escape")) return "Fire Escape";
+  if (s.includes("balcon")) return "Balconies";
+  if (s.includes("stair")) return "Stairs";
+  if (s.includes("gate") || s.includes("fence")) return "Fences & Gates";
+  if (s.includes("structural")) return "Structural Steel";
+  if (s.includes("rail")) return "Railings";
+  if (s.includes("restoration") || s.includes("repair")) return "Welding & Repairs";
+  if (s.includes("ironwork") || s.includes("window")) return "Custom Ironwork";
+  return "";
+}
+
+export default function GHLForm({ service }: { service?: string } = {}) {
+  // Unique ids: some pages show the form twice.
+  const uid = useId();
+  const fid = (name: string) => `${uid}-${name}`;
   const [form, setForm] = useState({
     name: "",
     preferredContact: "phone",
     phone: "",
     email: "",
-    serviceType: "",
+    serviceType: matchServiceType(service),
     projectAddress: "",
     projectDescription: "",
     timeline: "",
@@ -130,8 +148,8 @@ export default function GHLForm() {
       <form onSubmit={handleSubmit} className="space-y-6">
         <fieldset disabled={status === "sending"} className="space-y-6">
         <div>
-          <label htmlFor="name" className="form-label">Name *</label>
-          <input id="name" name="name" type="text" required autoComplete="name"
+          <label htmlFor={fid("name")} className="form-label">Name *</label>
+          <input id={fid("name")} name="name" type="text" required autoComplete="name"
             maxLength={120} value={form.name} onChange={handleChange}
             className="form-input" placeholder="Your name" />
         </div>
@@ -151,16 +169,16 @@ export default function GHLForm() {
         </fieldset>
         {form.preferredContact === "phone" ? (
           <div>
-            <label htmlFor="phone" className="form-label">Phone *</label>
-            <input id="phone" name="phone" type="tel" required autoComplete="tel"
+            <label htmlFor={fid("phone")} className="form-label">Phone *</label>
+            <input id={fid("phone")} name="phone" type="tel" required autoComplete="tel"
               maxLength={40} pattern="[+()0-9 .-]{7,40}"
               value={form.phone} onChange={handleChange}
               className="form-input" placeholder="(617) 555-1234" />
           </div>
         ) : (
           <div>
-            <label htmlFor="email" className="form-label">Email *</label>
-            <input id="email" name="email" type="email" required autoComplete="email"
+            <label htmlFor={fid("email")} className="form-label">Email *</label>
+            <input id={fid("email")} name="email" type="email" required autoComplete="email"
               maxLength={254} value={form.email} onChange={handleChange}
               className="form-input" placeholder="you@example.com" />
           </div>
@@ -169,9 +187,9 @@ export default function GHLForm() {
         {/* Service & Timeline Row */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div>
-            <label htmlFor="serviceType" className="form-label">What do you need? *</label>
+            <label htmlFor={fid("serviceType")} className="form-label">What do you need? *</label>
             <select
-              id="serviceType" name="serviceType" required
+              id={fid("serviceType")} name="serviceType" required
               value={form.serviceType} onChange={handleChange}
               className="form-input"
             >
@@ -182,9 +200,9 @@ export default function GHLForm() {
             </select>
           </div>
           <div>
-            <label htmlFor="timeline" className="form-label">Timeline</label>
+            <label htmlFor={fid("timeline")} className="form-label">Timeline</label>
             <select
-              id="timeline" name="timeline"
+              id={fid("timeline")} name="timeline"
               value={form.timeline} onChange={handleChange}
               className="form-input"
             >
@@ -198,9 +216,9 @@ export default function GHLForm() {
 
         {/* Project Address */}
         <div>
-          <label htmlFor="projectAddress" className="form-label">Project Address</label>
+          <label htmlFor={fid("projectAddress")} className="form-label">Project Address</label>
           <input
-            id="projectAddress" name="projectAddress" type="text" maxLength={300} autoComplete="street-address"
+            id={fid("projectAddress")} name="projectAddress" type="text" maxLength={300} autoComplete="street-address"
             value={form.projectAddress} onChange={handleChange}
             className="form-input"
             placeholder="123 Main St, Boston, MA"
@@ -209,9 +227,9 @@ export default function GHLForm() {
 
         {/* Project Description */}
         <div>
-          <label htmlFor="projectDescription" className="form-label">Tell us about your project *</label>
+          <label htmlFor={fid("projectDescription")} className="form-label">Tell us about your project *</label>
           <textarea
-            id="projectDescription" name="projectDescription" required maxLength={5000}
+            id={fid("projectDescription")} name="projectDescription" required maxLength={5000}
             value={form.projectDescription} onChange={handleChange}
             className="form-input min-h-[120px] resize-y"
             placeholder="Describe your project, include dimensions if possible. You can also text us photos at (617) 404-2589."
@@ -227,9 +245,9 @@ export default function GHLForm() {
 
         {/* How did you find us */}
         <div>
-          <label htmlFor="source" className="form-label">How did you find us?</label>
+          <label htmlFor={fid("source")} className="form-label">How did you find us?</label>
           <select
-            id="source" name="source"
+            id={fid("source")} name="source"
             value={form.source} onChange={handleChange}
             className="form-input"
           >
@@ -241,14 +259,14 @@ export default function GHLForm() {
         </div>
 
         {/* Text-message notice: no checkbox, sending the form is the agreement. */}
-        <p id="sms-notice" className="text-xs text-muted-foreground leading-relaxed">
+        <p id={fid("sms-notice")} className="text-xs text-muted-foreground leading-relaxed">
           {SMS_NOTICE_TEXT}
         </p>
 
         {/* Submit */}
         <button
           type="submit"
-          aria-describedby="sms-notice"
+          aria-describedby={fid("sms-notice")}
           disabled={status === "sending"}
           className="w-full bg-accent text-sidebar font-bold text-lg py-4 px-8 hover:opacity-90 transition-opacity disabled:opacity-50 tracking-wide uppercase"
         >

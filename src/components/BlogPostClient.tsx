@@ -88,6 +88,25 @@ export default function BlogPostClient({ post, categoryLabel, relatedPosts }: Bl
               dangerouslySetInnerHTML={{ __html: post.content }}
             />
 
+            {post.faqs && post.faqs.length > 0 && (
+              <section className="mt-10 md:mt-14" aria-labelledby="post-faq">
+                <h2 id="post-faq" className="font-display tracking-wide text-lg md:text-3xl text-foreground mb-4 md:mb-6">
+                  Common questions
+                </h2>
+                <div className="divide-y divide-border border-y border-border">
+                  {post.faqs.map((f) => (
+                    <details key={f.q} className="group py-4">
+                      <summary className="cursor-pointer list-none flex items-start justify-between gap-4 font-semibold text-foreground text-sm md:text-base min-h-11">
+                        <span>{f.q}</span>
+                        <span aria-hidden="true" className="text-accent transition-transform group-open:rotate-45 text-xl leading-none">+</span>
+                      </summary>
+                      <p className="mt-2 text-muted-foreground text-sm md:text-base leading-relaxed">{f.a}</p>
+                    </details>
+                  ))}
+                </div>
+              </section>
+            )}
+
             {/* Tags */}
             <div className="mt-8 md:mt-12 pt-6 md:pt-8 border-t border-border">
               <div className="flex flex-wrap gap-1.5 md:gap-2">

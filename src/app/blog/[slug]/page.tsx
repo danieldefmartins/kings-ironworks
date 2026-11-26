@@ -70,11 +70,42 @@ export default async function BlogPostPage({ params }: Props) {
     (p) => p.category === post.category && p.slug !== post.slug,
   ).slice(0, 2);
 
+  const url = `https://kingsironworks.com/blog/${post.slug}`;
+  const jsonLd: Record<string, unknown>[] = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      headline: post.title,
+      description: post.excerpt,
+      datePublished: post.publishedDate,
+      image: `https://kingsironworks.com${post.featuredImage}`,
+      mainEntityOfPage: url,
+      author: { "@type": "Organization", name: "King Iron Works", url: "https://kingsironworks.com" },
+      publisher: { "@type": "Organization", name: "King Iron Works", url: "https://kingsironworks.com" },
+    },
+  ];
+  if (post.faqs?.length) {
+    jsonLd.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: post.faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    });
+  }
+
   return (
+    <>
+      {jsonLd.map((d, i) => (
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(d).replace(/</g, "\\u003c") }} />
+      ))}
     <BlogPostClient
       post={post}
       categoryLabel={categoryLabel}
       relatedPosts={relatedPosts}
     />
+    </>
   );
 }
