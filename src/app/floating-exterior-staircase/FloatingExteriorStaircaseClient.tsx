@@ -7,7 +7,7 @@ import { useLocalPhone } from "@/hooks/useLocalPhone";
 import GHLFormPlaceholder from "@/components/GHLFormPlaceholder";
 import Link from "next/link";
 import {
-  ArrowRight, Award, CheckCircle2, Clock, Phone, Ruler, Shield, Snowflake, Sparkles,
+  ArrowRight, CheckCircle2, Clock, Phone, Ruler, Shield, Snowflake, Sparkles,
 } from "lucide-react";
 
 const IMG = "/images/portfolio-organized/Staircases/Exterior-Entry/king-iron-works-staircase-exterior";
@@ -199,8 +199,6 @@ export default function FloatingExteriorStaircaseClient() {
             <div className="flex flex-wrap gap-6 text-sm">
               <div className="flex items-center gap-2"><Shield className="w-5 h-5 text-accent" /><span>Licensed &amp; Insured</span></div>
               <div className="flex items-center gap-2"><Clock className="w-5 h-5 text-accent" /><span>25+ Years</span></div>
-              <div className="flex items-center gap-2"><Award className="w-5 h-5 text-accent" /><span>Veteran Owned</span></div>
-              <div className="flex items-center gap-2 px-3 py-1 bg-accent/20 border-2 border-accent"><span className="font-display font-bold">10% MILITARY DISCOUNT</span></div>
             </div>
           </div>
         </div>

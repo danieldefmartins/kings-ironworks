@@ -92,7 +92,7 @@ export default function CustomIronworkClient() {
             <p className="text-base md:text-2xl text-sidebar-foreground/90 mb-6 md:mb-8 max-w-3xl leading-relaxed">
               From gates and railings to staircases and ornamental work — every piece is
               designed, hand-forged, and finished in our own 15,000 sq ft fabrication shop in
-              Everett, MA. Over 20 years of craftsmanship. Free estimates.
+              Everett, MA. Over 25 years of craftsmanship. Free estimates.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mb-12">
               <Link href="#quote">
@@ -109,8 +109,7 @@ export default function CustomIronworkClient() {
             </div>
             <div className="flex flex-wrap gap-6 text-sm">
               <div className="flex items-center gap-2"><Wrench className="w-5 h-5 text-accent" /><span>OWN FABRICATION SHOP</span></div>
-              <div className="flex items-center gap-2"><Clock className="w-5 h-5 text-accent" /><span>20+ YEARS</span></div>
-              <div className="flex items-center gap-2 px-3 py-1 bg-accent/20 border-2 border-accent"><span className="font-display font-bold">10% MILITARY DISCOUNT</span></div>
+              <div className="flex items-center gap-2"><Clock className="w-5 h-5 text-accent" /><span>25+ YEARS</span></div>
             </div>
           </div>
         </div>
@@ -168,7 +167,7 @@ export default function CustomIronworkClient() {
       {/* Why Choose Us */}
       <section className="bg-sidebar text-sidebar-foreground py-24">
         <div className="container">
-          <h2 className="text-display text-4xl md:text-5xl text-center mb-16">WHY CHOOSE KINGS IRON WORKS</h2>
+          <h2 className="text-display text-4xl md:text-5xl text-center mb-16">WHY CHOOSE KING IRON WORKS</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             <div className="text-center">
               <div className="w-20 h-20 bg-accent/20 flex items-center justify-center mx-auto mb-6"><Wrench className="w-10 h-10 text-accent" /></div>
@@ -181,7 +180,7 @@ export default function CustomIronworkClient() {
             </div>
             <div className="text-center">
               <div className="w-20 h-20 bg-accent/20 flex items-center justify-center mx-auto mb-6"><Award className="w-10 h-10 text-accent" /></div>
-              <h3 className="text-heading text-2xl mb-4">20+ Years of Craftsmanship</h3>
+              <h3 className="text-heading text-2xl mb-4">25+ Years of Craftsmanship</h3>
               <p className="text-sidebar-foreground/80 leading-relaxed">
                 Since 2004, we&apos;ve completed thousands of custom ironwork projects across
                 Massachusetts and New England. Our experience means we get it right the first time.

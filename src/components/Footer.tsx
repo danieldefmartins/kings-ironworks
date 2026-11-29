@@ -24,16 +24,12 @@ export default function Footer() {
             />
             <p className="text-sidebar-foreground/70 text-sm leading-relaxed mb-4">
               Boston&apos;s premier historic ironwork restoration and fire escape specialists since 2004.
-              20+ years of American craftsmanship and safety excellence.
+              25+ years of American craftsmanship and safety excellence.
             </p>
             <div className="flex flex-wrap gap-2">
               <div className="flex items-center gap-2 px-3 py-2 bg-accent/20 border-2 border-accent">
                 <span className="text-lg">&#x1F1FA;&#x1F1F8;</span>
                 <span className="font-display font-bold text-sidebar-foreground text-xs">PROUD TO BE AMERICAN</span>
-              </div>
-              <div className="flex items-center gap-2 px-3 py-2 bg-accent/20 border-2 border-accent">
-                <span className="text-lg">&#x1F396;&#xFE0F;</span>
-                <span className="font-display font-bold text-sidebar-foreground text-xs">10% MILITARY DISCOUNT</span>
               </div>
             </div>
           </div>

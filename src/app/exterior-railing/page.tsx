@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Exterior Railing Installation & Fabrication | King Iron Works",
     description:
-      "Built to withstand New England weather. Custom exterior railings with weather-resistant coatings. ADA-compliant. 20+ years experience.",
+      "Built to withstand New England weather. Custom exterior railings with weather-resistant coatings. ADA-compliant. 25+ years experience.",
     url: "https://kingsironworks.com/exterior-railing",
     images: [
       {

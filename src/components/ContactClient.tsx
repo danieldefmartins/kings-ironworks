@@ -124,15 +124,6 @@ export default function ContactClient() {
                 </div>
               </Card>
 
-              <Card className="p-6 border border-accent/30 bg-accent/5">
-                <h3 className="text-heading text-lg mb-3">Military Discount</h3>
-                <p className="text-sm text-muted-foreground mb-2">
-                  <strong>10% OFF for active duty military, veterans, and their families.</strong>
-                </p>
-                <p className="text-xs text-muted-foreground">
-                  Thank you for your service. Mention this discount when requesting a quote.
-                </p>
-              </Card>
 
               <Card className="p-6 border border-border bg-card">
                 <h3 className="text-heading text-lg mb-2">Emergency Services</h3>

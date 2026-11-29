@@ -131,7 +131,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <h2>Schedule Your Fire Escape Inspection</h2>
 
-      <p>King Iron Works is a <strong>Licensed Fire Escape Installer</strong> offering inspection, certification, and repair services across Massachusetts and Florida. With 20+ years of experience and a full fabrication facility, we handle everything from routine inspections to complete fire escape replacement. See <a href="/fire-escape/inspection-certification">fire escape inspection and certification</a> and our <a href="/fire-escape/boston">Boston</a> and <a href="/fire-escape/cambridge">Cambridge</a> pages.</p>
+      <p>King Iron Works is a <strong>Licensed Fire Escape Installer</strong> offering inspection, certification, and repair services across Massachusetts and Florida. With 25+ years of experience and a full fabrication facility, we handle everything from routine inspections to complete fire escape replacement. See <a href="/fire-escape/inspection-certification">fire escape inspection and certification</a> and our <a href="/fire-escape/boston">Boston</a> and <a href="/fire-escape/cambridge">Cambridge</a> pages.</p>
 
       <p>Contact us at <a href="tel:16174042589"><strong>+1 617-404-2589</strong></a> or <a href="mailto:info@kingsironworks.com"><strong>info@kingsironworks.com</strong></a> to schedule your inspection.</p>
     `,
@@ -157,7 +157,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <p>The truth is, most fire escape problems don't happen overnight. They build up over years of New England weather, deferred maintenance, and the simple passage of time. But the good news? The warning signs are usually pretty obvious once you know what to look for.</p>
 
-      <p>We've been inspecting, repairing, and building fire escapes across Boston for over 20 years. Here are the five signs we tell every property owner to watch for — and what to do about each one.</p>
+      <p>We've been inspecting, repairing, and building fire escapes across Boston for over 25 years. Here are the five signs we tell every property owner to watch for — and what to do about each one.</p>
 
       <h2>1. Rust and Corrosion (Especially at Connection Points)</h2>
 
@@ -449,7 +449,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <h2>The Most Common Reasons Fire Escapes Fail in Boston</h2>
 
-      <p>After 20+ years of inspecting and repairing fire escapes across the city, here are the issues we see most frequently on failed inspections:</p>
+      <p>After 25+ years of inspecting and repairing fire escapes across the city, here are the issues we see most frequently on failed inspections:</p>
 
       <ul>
         <li><strong>Deep rust at wall connections</strong> — the steel beams or angles that penetrate the building wall are the most critical structural components, and they're also where moisture gets trapped. When these corrode, it's a serious structural concern.</li>
@@ -510,7 +510,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <p>The honest answer depends on what you're trying to accomplish, what your building looks like, and where it's located. Both materials are strong, both look great, and both can last for decades when properly maintained. But they're not interchangeable — they have different strengths, different weaknesses, and different situations where each one shines.</p>
 
-      <p>We've been fabricating and installing both wrought iron and steel across the Boston area for over 20 years. Here's our perspective on when to recommend one over the other.</p>
+      <p>We've been fabricating and installing both wrought iron and steel across the Boston area for over 25 years. Here's our perspective on when to recommend one over the other.</p>
 
       <h2>First Things First: What's the Actual Difference?</h2>
 
@@ -1209,7 +1209,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <p>A fire escape installation is one of those projects that feels overwhelming until you understand the process. The reality is straightforward: assess the building, engineer the solution, get the permits, fabricate the fire escape, install it, and get it certified. With the right contractor, the whole process runs smoothly and predictably.</p>
 
-      <p>The most important decision you'll make isn't which fire escape design to choose — it's choosing a contractor who can handle the entire process from start to finish, who communicates clearly with you and your tenants, and who builds something that will pass certification for the next 20+ years. That's the standard we hold ourselves to.</p>
+      <p>The most important decision you'll make isn't which fire escape design to choose — it's choosing a contractor who can handle the entire process from start to finish, who communicates clearly with you and your tenants, and who builds something that will pass certification for the next 25+ years. That's the standard we hold ourselves to.</p>
     `,
   },
   {

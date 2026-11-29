@@ -24,7 +24,7 @@ export default function FenceClient() {
             <p className="text-base md:text-2xl text-sidebar-foreground/90 mb-6 md:mb-8 max-w-3xl leading-relaxed">
               Protect your property with custom iron fencing built to last generations.
               From ornamental estate fences to heavy-duty security perimeters, every fence
-              is fabricated in our shop and installed by licensed professionals. 20+ years of expertise.
+              is fabricated in our shop and installed by licensed professionals. 25+ years of expertise.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mb-12">
               <PhoneLink tel={phone.tel}><Button size="lg" className="bg-accent hover:bg-accent/90 text-lg px-8 py-6 group"><Phone className="mr-2 w-6 h-6 group-hover:animate-bounce" />CALL NOW: {phone.display}</Button></PhoneLink>
@@ -32,9 +32,7 @@ export default function FenceClient() {
             </div>
             <div className="flex flex-wrap gap-6 text-sm">
               <div className="flex items-center gap-2"><Shield className="w-5 h-5 text-accent" /><span>Licensed & Insured</span></div>
-              <div className="flex items-center gap-2"><Clock className="w-5 h-5 text-accent" /><span>20+ Years Experience</span></div>
-              <div className="flex items-center gap-2"><Award className="w-5 h-5 text-accent" /><span>Veteran Owned</span></div>
-              <div className="flex items-center gap-2 px-3 py-1 bg-accent/20 border-2 border-accent"><span className="font-display font-bold">10% MILITARY DISCOUNT</span></div>
+              <div className="flex items-center gap-2"><Clock className="w-5 h-5 text-accent" /><span>25+ Years Experience</span></div>
             </div>
           </div>
         </div>
@@ -42,11 +40,11 @@ export default function FenceClient() {
 
       <section className="bg-accent text-accent-foreground py-20">
         <div className="container">
-          <h2 className="text-display text-4xl md:text-5xl text-center mb-16">WHY BOSTON TRUSTS KINGS IRONWORKS</h2>
+          <h2 className="text-display text-4xl md:text-5xl text-center mb-16">WHY BOSTON TRUSTS KING IRON WORKS</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
             <div><div className="text-6xl font-display font-black mb-2">500+</div><div className="text-lg">Fences Installed</div></div>
             <div><div className="text-6xl font-display font-black mb-2">100%</div><div className="text-lg">Custom Built</div></div>
-            <div><div className="text-6xl font-display font-black mb-2">20+</div><div className="text-lg">Years Licensed</div></div>
+            <div><div className="text-6xl font-display font-black mb-2">25+</div><div className="text-lg">Years Licensed</div></div>
             <div><div className="text-6xl font-display font-black mb-2">&infin;</div><div className="text-lg">Lifetime Materials</div></div>
           </div>
         </div>

@@ -4,7 +4,9 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { ALL_SEO_PAGES, getSeoPage } from "./index";
 import { SEO_IMAGE_SIZES } from "./image-sizes";
+import { SHOW_JOB_NOTES, withJobNotes } from "./job-notes";
 import { pageJsonLd } from "./jsonld";
+import { RESTORATION_PAGES } from "./restoration";
 
 const root = path.resolve(__dirname, "../../..");
 const json = JSON.stringify(ALL_SEO_PAGES);
@@ -61,5 +63,27 @@ describe("fire escape and restoration pages", () => {
       const types = pageJsonLd(p)["@graph"].map((g) => g["@type"]);
       expect(types).toEqual(["Service", "FAQPage", "BreadcrumbList"]);
     }
+  });
+
+  it("hide job notes until the owner approves them, but keep the code path", () => {
+    expect(SHOW_JOB_NOTES).toBe(false);
+    expect(ALL_SEO_PAGES.flatMap((p) => p.sections).some((s) => s.kind === "cases")).toBe(false);
+    const hub = RESTORATION_PAGES[0];
+    expect(withJobNotes(hub, true).sections.some((s) => s.kind === "cases")).toBe(true);
+  });
+
+  it("make no license, lead-paint, veteran or job-record claims (owner, 11/29)", () => {
+    expect(json).not.toMatch(/lead[- ]safe|lead paint|\blead\b|Labor Standards|veteran|military|Westwood|Peabody fire escapes|replica fence|job records|on our schedule/i);
+    expect(json).not.toMatch(/in-house (blast|galvaniz|powder)|sent out|outsourc|goes for coating|taken in/i);
+  });
+
+  it("say King Iron Works is a licensed fire escape installer where certification comes up", () => {
+    for (const path of ["/fire-escape", "/fire-escape/inspection-certification"]) {
+      expect(JSON.stringify(getSeoPage(path))).toContain("King Iron Works is a licensed fire escape installer.");
+    }
+  });
+
+  it("give the shop address with its unit number", () => {
+    for (const m of json.matchAll(/69 Norman St[^"]{0,12}/g)) expect(m[0]).toMatch(/^69 Norman St, Unit 20/);
   });
 });

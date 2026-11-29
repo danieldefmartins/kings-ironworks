@@ -24,7 +24,7 @@ export default function ExteriorRailingClient() {
             <p className="text-base md:text-2xl text-sidebar-foreground/90 mb-6 md:mb-8 max-w-3xl leading-relaxed">
               Built to withstand New England weather. Custom exterior railings for porches, decks,
               and stairways—fabricated from premium materials with weather-resistant coatings.
-              ADA-compliant designs available. 20+ years of proven durability.
+              ADA-compliant designs available. 25+ years of proven durability.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mb-12">
               <PhoneLink tel={phone.tel}>
@@ -41,9 +41,7 @@ export default function ExteriorRailingClient() {
             </div>
             <div className="flex flex-wrap gap-6 text-sm">
               <div className="flex items-center gap-2"><Shield className="w-5 h-5 text-accent" /><span>Licensed & Insured</span></div>
-              <div className="flex items-center gap-2"><Clock className="w-5 h-5 text-accent" /><span>20+ Years Experience</span></div>
-              <div className="flex items-center gap-2"><Award className="w-5 h-5 text-accent" /><span>Veteran Owned</span></div>
-              <div className="flex items-center gap-2 px-3 py-1 bg-accent/20 border-2 border-accent"><span className="font-display font-bold">10% MILITARY DISCOUNT</span></div>
+              <div className="flex items-center gap-2"><Clock className="w-5 h-5 text-accent" /><span>25+ Years Experience</span></div>
             </div>
           </div>
         </div>
@@ -51,11 +49,11 @@ export default function ExteriorRailingClient() {
 
       <section className="bg-accent text-accent-foreground py-20">
         <div className="container">
-          <h2 className="text-display text-4xl md:text-5xl text-center mb-16">WHY BOSTON TRUSTS KINGS IRONWORKS</h2>
+          <h2 className="text-display text-4xl md:text-5xl text-center mb-16">WHY BOSTON TRUSTS KING IRON WORKS</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
             <div><div className="text-6xl font-display font-black mb-2">500+</div><div className="text-lg">Projects Completed</div></div>
             <div><div className="text-6xl font-display font-black mb-2">100%</div><div className="text-lg">All Weather Rated</div></div>
-            <div><div className="text-6xl font-display font-black mb-2">20+</div><div className="text-lg">Years Licensed</div></div>
+            <div><div className="text-6xl font-display font-black mb-2">25+</div><div className="text-lg">Years Licensed</div></div>
             <div><div className="text-6xl font-display font-black mb-2">ADA</div><div className="text-lg">Code Compliant</div></div>
           </div>
         </div>

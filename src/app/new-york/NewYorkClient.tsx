@@ -29,11 +29,10 @@ export default function NewYorkClient() {
 
   const benefits = [
     "Serving all of New York State",
-    "20+ years of ironwork expertise",
+    "25+ years of ironwork expertise",
     "NYC building code compliant",
     "Licensed and fully insured",
     "Free on-site consultations",
-    "Veteran-owned business",
   ];
 
   return (
@@ -74,7 +73,7 @@ export default function NewYorkClient() {
                 WHY NEW YORK TRUSTS KING IRON GROUP
               </h2>
               <p className="text-xl mb-8">
-                With over 20 years of experience in the Northeast, we bring Boston-grade craftsmanship to New York.
+                With over 25 years of experience in the Northeast, we bring Boston-grade craftsmanship to New York.
                 From Manhattan brownstones to upstate commercial projects, we deliver excellence on every job.
               </p>
 
@@ -97,7 +96,7 @@ export default function NewYorkClient() {
 
             <div className="grid grid-cols-2 gap-4">
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
-                <div className="text-5xl font-display font-bold text-accent mb-2">20+</div>
+                <div className="text-5xl font-display font-bold text-accent mb-2">25+</div>
                 <div className="text-sm text-muted-foreground">Years of Experience</div>
               </Card>
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
@@ -109,8 +108,8 @@ export default function NewYorkClient() {
                 <div className="text-sm text-muted-foreground">Fire Escape Certs</div>
               </Card>
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
-                <div className="text-5xl font-display font-bold text-accent mb-2">10%</div>
-                <div className="text-sm text-muted-foreground">Military Discount</div>
+                <div className="text-5xl font-display font-bold text-accent mb-2">2004</div>
+                <div className="text-sm text-muted-foreground">In Business Since</div>
               </Card>
             </div>
           </div>

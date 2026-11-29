@@ -66,7 +66,7 @@ export const FIRE_ESCAPE_PAGES: SeoPage[] = [
     intro:
       "We build fire escapes in our Everett shop, and we inspect, repair and repaint existing ones on brick walk-ups, triple-deckers and commercial buildings around Boston. The same crew can take a fire escape from the inspection, through the steel work, to the paperwork your city asks for.",
     shortAnswer:
-      "In Massachusetts, existing fire escapes have to be examined and certified every five years, and Boston and Cambridge each take that on their own affidavit. If yours is due, has failed, or is rusting, text us photos or call (617) 404-2589. We tell you what it needs and do the steel work in-house.",
+      "In Massachusetts, existing fire escapes have to be examined and certified every five years, and Boston and Cambridge each take that on their own affidavit. If yours is due, has failed, or is rusting, text us photos or call (617) 404-2589. We tell you what it needs and do the steel work in-house. King Iron Works is a licensed fire escape installer.",
     hero: { key: "fire-escape-zigzag-brick", alt: "Black steel zigzag fire escape with landings at every floor on a brick apartment building, installed by King Iron Works" },
     serviceName: "Fire escape inspection, repair and installation",
     serviceType: "Fire escape contractor",
@@ -156,14 +156,14 @@ export const FIRE_ESCAPE_PAGES: SeoPage[] = [
         kind: "prose",
         h2: "Where we work",
         body: [
-          "Our shop is at 69 Norman St in Everett, so Greater Boston is home ground: [Boston](/fire-escape/boston), [Cambridge](/fire-escape/cambridge), [Somerville](/fire-escape/somerville), [Lynn](/fire-escape/lynn), Chelsea, Revere, Malden, Medford, Quincy and the [North Shore](/north-shore). We also work in [Worcester](/fire-escape/worcester), [Lowell](/lowell) and [Lawrence](/lawrence).",
+          "Our shop is at 69 Norman St, Unit 20 in Everett, so Greater Boston is home ground: [Boston](/fire-escape/boston), [Cambridge](/fire-escape/cambridge), [Somerville](/fire-escape/somerville), [Lynn](/fire-escape/lynn), Chelsea, Revere, Malden, Medford, Quincy and the [North Shore](/north-shore). We also work in [Worcester](/fire-escape/worcester), [Lowell](/lowell) and [Lawrence](/lawrence).",
           "Outside Massachusetts we serve [New Hampshire](/new-hampshire), [Rhode Island](/rhode-island), [Connecticut](/connecticut), [Maine](/maine) and [New York](/new-york). Each state has its own rules for fire escapes, so we start every out-of-state job by reading what your building department or notice asks for.",
         ],
       },
     ],
     faqs: [
       { q: "How often does a fire escape have to be inspected in Massachusetts?", a: "Every five years. The State Building Code requires existing fire escapes, egress balconies, exterior stairways and bridges to be examined and/or tested and certified every five years, and the certification is filed with the local building official." },
-      { q: "Who can certify a fire escape in Boston?", a: "Boston Inspectional Services says re-certification is done by a Massachusetts registered professional engineer or a licensed fire escape installer." },
+      { q: "Who can certify a fire escape in Boston?", a: "Boston Inspectional Services says re-certification is done by a Massachusetts registered professional engineer or a licensed fire escape installer. King Iron Works is a licensed fire escape installer." },
       { q: "My fire escape failed inspection. What now?", a: "Send us the report. Each item on it becomes a line on our quote. We make the repairs, it gets re-checked, and the affidavit is filed once it passes. See [fire escape repair](/fire-escape/repair)." },
       { q: "Can you just paint it?", a: "We can, but we check the steel first. Paint over rusted-through steel looks fine until someone stands on it. See [painting and coating](/fire-escape/painting-coating)." },
       { q: "How much does a fire escape repair cost?", a: "It depends on the height and access, how much steel has to be replaced, the condition of the brick the anchors sit in, and how much prep the paint needs. We price from photos when we can and from a site visit when it's structural, and every line is itemized." },
@@ -186,7 +186,7 @@ export const FIRE_ESCAPE_PAGES: SeoPage[] = [
     intro:
       "Massachusetts requires existing fire escapes to be examined and certified every five years. Here is what that inspection covers, how it gets filed in Boston and Cambridge, and what happens when something doesn't pass.",
     shortAnswer:
-      "Every five years, someone qualified has to examine (and, where needed, test) each fire escape and certify it, and the affidavit goes to your city's building department. In Boston that person is a registered professional engineer or a licensed fire escape installer. If anything fails, it is repaired and re-checked before the affidavit is filed.",
+      "Every five years, someone qualified has to examine (and, where needed, test) each fire escape and certify it, and the affidavit goes to your city's building department. In Boston that person is a registered professional engineer or a licensed fire escape installer; King Iron Works is a licensed fire escape installer. If anything fails, it is repaired and re-checked before the affidavit is filed.",
     hero: { key: "fire-escape-brick-drop-ladder", alt: "Black steel fire escape with balconies and a ladder on an older brick apartment building" },
     serviceName: "Fire escape inspection and five-year certification",
     serviceType: "Fire escape inspection",
@@ -244,7 +244,7 @@ export const FIRE_ESCAPE_PAGES: SeoPage[] = [
     ],
     faqs: [
       { q: "How often does a fire escape need to be certified in Massachusetts?", a: "Every five years, under the State Building Code. Boston Inspectional Services states it the same way: all fire escapes must be re-certified every five years." },
-      { q: "Who is allowed to certify it?", a: "In Boston, a Massachusetts registered professional engineer or a licensed fire escape installer. Other cities file through their own building departments; the affidavit goes to the local building official." },
+      { q: "Who is allowed to certify it?", a: "In Boston, a Massachusetts registered professional engineer or a licensed fire escape installer. King Iron Works is a licensed fire escape installer. Other cities file through their own building departments; the affidavit goes to the local building official." },
       { q: "Does painting count as an inspection?", a: "No. Painting protects the steel, but the five-year certification is a separate examination of the structure. Paint can also hide rust-through, which is why we inspect before we paint." },
       { q: "Do tenants have to be home?", a: "We need access to the fire escape from inside on each floor, usually one window. Most owners arrange a date with tenants in advance; nobody needs to stay home for the whole visit." },
       { q: "What if it fails?", a: "You get a written list of what failed. Once those items are repaired and re-checked, the affidavit can be filed. See [fire escape repair](/fire-escape/repair) and [what happens after a failed inspection in Boston](/blog/failed-fire-escape-inspection-boston)." },
@@ -312,7 +312,7 @@ export const FIRE_ESCAPE_PAGES: SeoPage[] = [
         groups: [
           { title: "Access", items: ["Height and number of floors", "Whether we need a lift, scaffold or a sidewalk permit", "Cars, fences or roofs underneath"] },
           { title: "The steel", items: ["How much has rusted through", "Whether parts can be repaired in place or must come to the shop", "Welded or bolted connections"] },
-          { title: "The building", items: ["Condition of the brick or framing the anchors sit in", "Lead paint on an older fire escape (more prep and containment)", "The permit and filing your city requires"] },
+          { title: "The building", items: ["Condition of the brick or framing the anchors sit in", "The permit and filing your city requires"] },
         ],
       },
       {
@@ -341,13 +341,13 @@ export const FIRE_ESCAPE_PAGES: SeoPage[] = [
     shortName: "Painting & Coating",
     title: "Fire Escape Painting & Rust Coating in Boston, MA",
     description:
-      "Fire escape painting by ironworkers: steel checked first, rust removed, primer and topcoat, lead-safe prep on older buildings. Greater Boston, MA.",
+      "Fire escape painting by ironworkers: steel checked first, loose rust and paint removed, bare steel primed, then a topcoat. Greater Boston, MA.",
     eyebrow: "Fire escapes · Painting & coating",
     h1: "Fire Escape Painting & Rust Protection",
     intro:
       "Paint is what keeps a fire escape from rusting away between inspections. We paint them as ironworkers: the steel gets checked first, the rust comes off, and the coating goes on bare, clean metal.",
     shortAnswer:
-      "A good fire escape paint job is mostly prep: remove loose rust and paint, treat and prime bare steel, then topcoat. Before any of that, we check the steel, because paint can hide parts that have rusted through. On older buildings, old paint layers may contain lead and are handled under lead-safe rules.",
+      "A good fire escape paint job is mostly prep: remove loose rust and paint, treat and prime bare steel, then topcoat. Before any of that, we check the steel, because paint can hide parts that have rusted through.",
     hero: { key: "fire-escape-four-story-apartment", alt: "Black steel fire escape with landings on four floors of an apartment building" },
     serviceName: "Fire escape painting and coating",
     serviceType: "Fire escape painting",
@@ -374,14 +374,6 @@ export const FIRE_ESCAPE_PAGES: SeoPage[] = [
         ],
       },
       {
-        kind: "prose",
-        h2: "Lead paint on older fire escapes",
-        body: [
-          "Many fire escapes in Boston-area buildings carry decades of paint, and older layers can contain lead. Scraping or sanding that paint makes lead dust and chips. On homes built before 1978, scraping more than a small patch of exterior paint counts as regulated renovation work. Massachusetts runs its own EPA-authorized lead-safe renovation program through the [Department of Labor Standards](https://www.mass.gov/info-details/lead-safe-renovation-for-contractors), with set work practices: open-flame burning of painted surfaces is prohibited, and power sanding, grinding or blasting is allowed only with HEPA-filtered dust collection.",
-          "In practice this means containment under the work area, collecting chips and debris instead of letting them fall, and cleanup at the end of each day. It adds time and cost, which is why we ask the age of the building when we quote.",
-        ],
-      },
-      {
         kind: "checklist",
         h2: "What decides how long the paint lasts",
         groups: [
@@ -402,7 +394,6 @@ export const FIRE_ESCAPE_PAGES: SeoPage[] = [
       { q: "How often should a fire escape be painted?", a: "When the paint starts to fail: flaking, chalking, or rust spots breaking through. Coastal exposure, road salt and standing water shorten that. Touching up chips each year makes a full repaint last longer." },
       { q: "Can you paint a fire escape in winter?", a: "Paint has minimum temperature limits for the steel and the air, printed on the product. In cold months we can do repairs and prime, and topcoat when it's warm enough." },
       { q: "Does painting renew the certification?", a: "No. The five-year certification is a structural examination, separate from painting. We often do both on the same job: inspect, repair, paint, then file." },
-      { q: "Is lead paint a problem?", a: "On older buildings it can be. Old layers may contain lead, so removal is done with containment and cleanup under lead-safe rules. Tell us the year the building was built when you ask for a quote." },
       { q: "What color do fire escapes come in?", a: "Black is most common in the Boston area, and it's our usual finish. We can match another color; in a historic district, check whether the commission has a say." },
     ],
     related: [{ href: "/fire-escape/repair", label: "Fire escape repair", text: "Fix the steel before it gets painted." }, { href: "/fire-escape/inspection-certification", label: "Inspection & certification", text: "The five-year examination and affidavit." }, GUIDES.warning, { href: "/building-restoration/sandblasting-powder-coating", label: "Blasting, galvanizing & powder coating", text: "Shop finishes for railings, fences and gates." }, { href: "/blog/maintain-iron-railings-new-england-winters", label: "Iron through New England winters", text: "Season-by-season upkeep for exterior ironwork." }, { href: "/new-york", label: "New York", text: "Our New York service page." }],

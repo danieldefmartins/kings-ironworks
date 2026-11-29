@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://kingsironworks.com/cable-railing" },
   openGraph: {
     title: "Cable Railing Systems & Installation | King Iron Works",
-    description: "200+ cable systems installed. 316 marine-grade stainless steel. Indoor & outdoor applications. 20+ years precision installation.",
+    description: "200+ cable systems installed. 316 marine-grade stainless steel. Indoor & outdoor applications. 25+ years precision installation.",
     url: "https://kingsironworks.com/cable-railing",
     images: [{ url: "/images/portfolio-organized/Railings/Cable-Railing/king-iron-works-cable-railing-project-1.jpg", width: 1200, height: 630, alt: "Cable railing system by King Iron Works" }],
   },

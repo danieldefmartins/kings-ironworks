@@ -30,9 +30,7 @@ export default function DeckRailingClient() {
             </div>
             <div className="flex flex-wrap gap-6 text-sm">
               <div className="flex items-center gap-2"><Shield className="w-5 h-5 text-accent" /><span>Licensed & Insured</span></div>
-              <div className="flex items-center gap-2"><Clock className="w-5 h-5 text-accent" /><span>20+ Years Experience</span></div>
-              <div className="flex items-center gap-2"><Award className="w-5 h-5 text-accent" /><span>Veteran Owned</span></div>
-              <div className="flex items-center gap-2 px-3 py-1 bg-accent/20 border-2 border-accent"><span className="font-display font-bold">10% MILITARY DISCOUNT</span></div>
+              <div className="flex items-center gap-2"><Clock className="w-5 h-5 text-accent" /><span>25+ Years Experience</span></div>
             </div>
           </div>
         </div>
@@ -40,12 +38,12 @@ export default function DeckRailingClient() {
 
       <section className="bg-accent text-accent-foreground py-20">
         <div className="container">
-          <h2 className="text-display text-4xl md:text-5xl text-center mb-16">WHY CHOOSE KINGS IRONWORKS</h2>
+          <h2 className="text-display text-4xl md:text-5xl text-center mb-16">WHY CHOOSE KING IRON WORKS</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
             {[
               { stat: "300+", label: "Decks Completed" },
               { stat: "100%", label: "Weather Rated" },
-              { stat: "20+", label: "Years Experience" },
+              { stat: "25+", label: "Years Experience" },
               { stat: "100%", label: "Custom Built" },
             ].map((item, index) => (
               <div key={index}>

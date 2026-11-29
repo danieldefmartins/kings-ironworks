@@ -6,7 +6,7 @@ import type { SeoPage } from "./types";
 const FE_LINKS = {
   inspection: { href: "/fire-escape/inspection-certification", label: "Inspection & certification", text: "What the five-year examination covers." },
   repair: { href: "/fire-escape/repair", label: "Fire escape repair", text: "Fixing what an inspection finds." },
-  painting: { href: "/fire-escape/painting-coating", label: "Painting & coating", text: "Prep, primer and paint, lead-safe on older buildings." },
+  painting: { href: "/fire-escape/painting-coating", label: "Painting & coating", text: "Steel checked first, then prep, primer and paint." },
   install: { href: "/fire-escape/installation-replacement", label: "New & replacement", text: "New fire escapes from our Everett shop." },
 };
 
@@ -76,7 +76,7 @@ export const CITY_PAGES: SeoPage[] = [
           { title: "Inspect every component", text: "Anchors, brackets, platforms, stairs, guards and ladders, with photos." },
           { title: "Itemized quote", text: "Each repair priced on its own; required items separated from recommendations." },
           { title: "Permit and repairs", text: "Repairs under a Short-Form Permit, with parts made in our Everett shop." },
-          { title: "Paint", text: "Lead-safe prep on older buildings, then primer and paint." },
+          { title: "Paint", text: "Rust and loose paint removed, then primer and paint." },
           { title: "Affidavit to ISD", text: "Filed once the fire escape passes." },
         ],
       },
@@ -133,7 +133,6 @@ export const CITY_PAGES: SeoPage[] = [
         h2: "Cambridge buildings",
         body: [
           "Much of what we see in Cambridge is wood-frame two- and three-family houses with exterior stairs and landings at the back, and brick apartment buildings with stair-type fire escapes. On wood houses, the steel is often sound but its connections to the framing need attention; on brick, it's the anchors in the masonry.",
-          "We've worked in Cambridge on railings as well as stairs: an exterior steel railing that we removed, repaired, painted and reinstalled with new anchors. That job is in our [railing restoration](/building-restoration/railing-restoration) records.",
         ],
         aside: { key: "fire-escape-two-level-rear-stair", alt: "Two-level black steel rear stair and landing at a brick building" },
       },
@@ -147,9 +146,9 @@ export const CITY_PAGES: SeoPage[] = [
       { q: "Does Cambridge have its own fire escape affidavit?", a: "Yes. Cambridge Inspectional Services takes the five-year certification on its own fire escape and fire balcony affidavit, with its own fee." },
       { q: "How often must Cambridge fire escapes be certified?", a: "Every five years, under the Massachusetts State Building Code." },
       { q: "My building is in a Cambridge historic district. Do repairs need approval?", a: "All exterior changes in Cambridge historic districts are reviewed. Repairs done in kind can qualify for a Certificate of Non-Applicability, which staff often issue on the spot. Check with the Historical Commission first." },
-      { q: "How far is your shop from Cambridge?", a: "Our shop is at 69 Norman St in Everett, a short drive from Cambridge." },
+      { q: "How far is your shop from Cambridge?", a: "Our shop is at 69 Norman St, Unit 20 in Everett, a short drive from Cambridge." },
     ],
-    related: [FE_LINKS.inspection, FE_LINKS.repair, FE_LINKS.painting, { href: "/building-restoration/railing-restoration", label: "Railing restoration", text: "Including our Cambridge railing job." }, { href: "/fire-escape/somerville", label: "Fire escapes in Somerville", text: "Next door to Cambridge." }, { href: "/fire-escape/boston", label: "Fire escapes in Boston", text: "Boston's permits and affidavit." }],
+    related: [FE_LINKS.inspection, FE_LINKS.repair, FE_LINKS.painting, { href: "/building-restoration/railing-restoration", label: "Railing restoration", text: "Railings removed, repaired and reinstalled." }, { href: "/fire-escape/somerville", label: "Fire escapes in Somerville", text: "Next door to Cambridge." }, { href: "/fire-escape/boston", label: "Fire escapes in Boston", text: "Boston's permits and affidavit." }],
     form: { variant: "fire-escape", heading: "Get a Cambridge fire escape quote" },
   },
 
@@ -205,7 +204,7 @@ export const CITY_PAGES: SeoPage[] = [
       { q: "Does Somerville inspect fire escapes?", a: "Yes. Somerville's ISD Building Division lists fire escapes among its field inspections, and the Massachusetts five-year certification applies." },
       { q: "Are triple-decker rear stairs covered by the five-year rule?", a: "The State Building Code covers exterior fire escapes, egress balconies, exterior stairways and bridges. Ask Somerville ISD how it applies to your building." },
       { q: "Do you repair wood stairs and porches?", a: "We do the steel. Wood porch and framing repairs are carpentry; we work alongside your carpenter where the two meet." },
-      { q: "How close is your shop?", a: "Our shop is at 69 Norman St in Everett, next to Somerville." },
+      { q: "How close is your shop?", a: "Our shop is at 69 Norman St, Unit 20 in Everett, next to Somerville." },
     ],
     related: [FE_LINKS.inspection, FE_LINKS.repair, FE_LINKS.install, { href: "/fire-escape/cambridge", label: "Fire escapes in Cambridge", text: "Cambridge's own affidavit." }, { href: "/everett", label: "Our home base: Everett", text: "Our shop and the towns around it." }, { href: "/exterior-railing", label: "Exterior railings", text: "Steel railings for porches and stairs." }],
     form: { variant: "fire-escape", heading: "Get a Somerville fire escape quote" },
@@ -244,7 +243,6 @@ export const CITY_PAGES: SeoPage[] = [
         h2: "What we usually fix before an inspection",
         body: [
           "Loose handrails and guards on rear stairs and porches, rusted stair stringers and landings, missing pickets, and fire escape platforms and ladders that haven't been looked at in years. Most of it is repair, done with parts made in our shop.",
-          "We're working on the North Shore now: two fire escapes in Peabody are on our schedule to be restored, with new members, treads and railings where needed, then primer and paint.",
         ],
         aside: { key: "egress-stair-two-landings-brick", alt: "Black steel stair with two landings beside a brick building" },
       },
@@ -253,7 +251,7 @@ export const CITY_PAGES: SeoPage[] = [
     faqs: [
       { q: "Does Lynn inspect rental porches and stairs?", a: "Yes. Lynn's rental inspection program runs every five years and its checklist covers exterior porches, handrails, steps and egress." },
       { q: "Is that the same as the fire escape certification?", a: "No. The fire escape certification comes from the State Building Code. The rental inspection is Lynn's own program. A building with fire escapes may need both." },
-      { q: "Do you work in Peabody, Salem and Swampscott?", a: "Yes. We work across the North Shore; two Peabody fire escapes are on our schedule now." },
+      { q: "Do you work in Peabody, Salem and Swampscott?", a: "Yes. We work across the North Shore from our shop in Everett." },
     ],
     related: [FE_LINKS.inspection, FE_LINKS.repair, { href: "/north-shore", label: "North Shore", text: "Our North Shore service page." }, { href: "/exterior-railing", label: "Exterior railings", text: "New porch and stair railings." }, FE_LINKS.painting, { href: "/fire-escape/boston", label: "Fire escapes in Boston", text: "Boston's permits and affidavit." }],
     form: { variant: "fire-escape", heading: "Get a Lynn fire escape quote" },

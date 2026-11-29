@@ -73,7 +73,7 @@ function StructureSelector({
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            20+ years of master craftsmanship. Thousands of staircases built.
+            25+ years of master craftsmanship. Thousands of staircases built.
             The largest custom staircase fabricator in New England — from our
             state-of-the-art Everett facility to your home.
           </motion.p>
@@ -404,11 +404,11 @@ function Summary({
               </Button>
             </Link>
             <a
-              href="tel:+16173003530"
+              href="tel:+16174042589"
               className="inline-flex items-center gap-2 px-8 h-14 border border-white/10 text-white/50 font-display font-bold text-sm tracking-wide uppercase hover:border-accent/30 hover:text-white transition-colors"
             >
               <Phone className="w-4 h-4" />
-              (617) 300-3530
+              (617) 404-2589
             </a>
           </div>
 

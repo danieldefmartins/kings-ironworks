@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { CITY_PAGES } from "./cities";
 import { FIRE_ESCAPE_PAGES } from "./fire-escape";
+import { withJobNotes } from "./job-notes";
 import { SITE } from "./jsonld";
 import { RESTORATION_PAGES } from "./restoration";
 import type { SeoPage } from "./types";
 
-export const ALL_SEO_PAGES: SeoPage[] = [...FIRE_ESCAPE_PAGES, ...CITY_PAGES, ...RESTORATION_PAGES];
+export const ALL_SEO_PAGES: SeoPage[] = [...FIRE_ESCAPE_PAGES, ...CITY_PAGES, ...RESTORATION_PAGES].map((p) => withJobNotes(p));
 
 export function getSeoPage(path: string): SeoPage | undefined {
   return ALL_SEO_PAGES.find((p) => p.path === path);

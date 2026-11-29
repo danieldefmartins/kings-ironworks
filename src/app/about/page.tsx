@@ -5,17 +5,17 @@ import { Card } from "@/components/ui/card";
 import { ArrowRight, Award, Users, Wrench, Shield } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About King Iron Works — 20+ Years of Master Craftsmanship",
+  title: "About King Iron Works — 25+ Years of Master Craftsmanship",
   description:
-    "Learn about King Iron Works — 20+ years of custom ironwork, fire escape services, and historic restoration in Boston. 100% in-house fabrication in Everett, MA.",
+    "Learn about King Iron Works — 25+ years of custom ironwork, fire escape services, and historic restoration in Boston. 100% in-house fabrication in Everett, MA.",
   alternates: {
-    canonical: "https://www.kingsironworks.com/about",
+    canonical: "https://kingsironworks.com/about",
   },
   openGraph: { images: [{ url: "/images/og-default.jpg", width: 1200, height: 630, alt: "King Iron Works custom ironwork" }],
-    title: "About King Iron Works — 20+ Years of Master Craftsmanship",
+    title: "About King Iron Works — 25+ Years of Master Craftsmanship",
     description:
-      "Learn about King Iron Works — 20+ years of custom ironwork, fire escape services, and historic restoration in Boston. 100% in-house fabrication in Everett, MA.",
-    url: "https://www.kingsironworks.com/about",
+      "Learn about King Iron Works — 25+ years of custom ironwork, fire escape services, and historic restoration in Boston. 100% in-house fabrication in Everett, MA.",
+    url: "https://kingsironworks.com/about",
     siteName: "King Iron Works",
     type: "website",
   },
@@ -37,7 +37,7 @@ export default function AboutPage() {
           <p className="section-eyebrow mb-4" style={{ color: "var(--accent)" }}>Our Story</p>
           <h1 className="text-display text-4xl md:text-6xl mb-6">About King Iron Works</h1>
           <p className="text-xl md:text-2xl text-sidebar-foreground/80 max-w-2xl">
-            20+ years of craftsmanship, innovation, and dedication to excellence
+            25+ years of craftsmanship, innovation, and dedication to excellence
           </p>
         </div>
       </section>
@@ -92,12 +92,6 @@ export default function AboutPage() {
               American manufacturing, and American values.
             </p>
             <div className="flex flex-wrap justify-center gap-4 mt-6">
-              <div className="flex items-center gap-2 px-4 py-2 bg-secondary border border-accent/30">
-                <span className="font-display font-bold text-sm">10% Military Discount</span>
-              </div>
-              <div className="flex items-center gap-2 px-4 py-2 bg-secondary border border-accent/30">
-                <span className="font-display font-bold text-sm">Veteran Owned &amp; Operated</span>
-              </div>
               <div className="flex items-center gap-2 px-4 py-2 bg-secondary border border-accent/30">
                 <span className="font-display font-bold text-sm">Supporting Our Troops</span>
               </div>
@@ -198,7 +192,7 @@ export default function AboutPage() {
         <div className="container">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             <div className="text-center">
-              <div className="text-5xl lg:text-6xl font-display font-bold mb-2">20+</div>
+              <div className="text-5xl lg:text-6xl font-display font-bold mb-2">25+</div>
               <div className="text-lg">Years in Business</div>
             </div>
             <div className="text-center">

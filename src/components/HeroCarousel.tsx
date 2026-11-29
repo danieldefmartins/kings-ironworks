@@ -21,7 +21,7 @@ export const heroSlides = [
     alt: "Grand ornamental staircase — 25+ years of master craftsmanship",
     title: "Custom Staircases",
     subtitle: "25+ Years of Master Craftsmanship",
-    description: "From grand ornamental to sleek modern — we've built 1,000+ staircases across 9 states. Licensed, insured, and trusted by homeowners and contractors since 2001.",
+    description: "From grand ornamental to sleek modern — we've built 1,000+ staircases across 9 states. Licensed, insured, and trusted by homeowners and contractors since 2004.",
     link: "/portfolio/staircases",
   },
   {
@@ -227,7 +227,7 @@ export default function HeroCarousel({ cityName, stateName }: HeroCarouselProps)
       <div className="absolute bottom-0 left-0 right-0 z-10 pb-6 sm:pb-10">
         <div className="px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto lg:mx-0 lg:ml-8 xl:ml-16">
           <div className="inline-block px-3 py-1.5 bg-accent text-accent-foreground text-xs font-display font-bold tracking-wider mb-3">
-            {locationBadge || heroSlides[currentSlide]?.subtitle || "SINCE 2001 · 25+ YEARS OF EXCELLENCE"}
+            {locationBadge || heroSlides[currentSlide]?.subtitle || "SINCE 2004 · 25+ YEARS OF EXCELLENCE"}
           </div>
 
           <h1

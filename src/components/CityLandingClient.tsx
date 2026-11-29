@@ -97,7 +97,7 @@ export default function CityLandingClient({
             </div>
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-background p-6 text-center">
-                <p className="font-display text-3xl font-bold text-accent">20+</p>
+                <p className="font-display text-3xl font-bold text-accent">25+</p>
                 <p className="text-sm text-foreground/60 mt-1">Years Experience</p>
               </div>
               <div className="bg-background p-6 text-center">

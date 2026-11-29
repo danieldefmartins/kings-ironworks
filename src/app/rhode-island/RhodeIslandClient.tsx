@@ -29,11 +29,10 @@ export default function RhodeIslandClient() {
 
   const benefits = [
     "Serving all of Rhode Island",
-    "20+ years of ironwork expertise",
+    "25+ years of ironwork expertise",
     "Coastal-resistant materials and finishes",
     "Licensed and fully insured",
     "Free on-site consultations",
-    "Veteran-owned business",
   ];
 
   return (
@@ -74,7 +73,7 @@ export default function RhodeIslandClient() {
                 WHY RHODE ISLAND TRUSTS KING IRON GROUP
               </h2>
               <p className="text-xl mb-8">
-                For over 20 years, we&apos;ve been trusted ironwork specialists across New England.
+                For over 25 years, we&apos;ve been trusted ironwork specialists across New England.
                 From Providence&apos;s historic Federal Hill to Newport&apos;s iconic mansions, our work honors Rhode Island&apos;s heritage.
               </p>
 
@@ -97,7 +96,7 @@ export default function RhodeIslandClient() {
 
             <div className="grid grid-cols-2 gap-4">
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
-                <div className="text-5xl font-display font-bold text-accent mb-2">20+</div>
+                <div className="text-5xl font-display font-bold text-accent mb-2">25+</div>
                 <div className="text-sm text-muted-foreground">Years of Experience</div>
               </Card>
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
@@ -109,8 +108,8 @@ export default function RhodeIslandClient() {
                 <div className="text-sm text-muted-foreground">Fire Escape Certs</div>
               </Card>
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
-                <div className="text-5xl font-display font-bold text-accent mb-2">10%</div>
-                <div className="text-sm text-muted-foreground">Military Discount</div>
+                <div className="text-5xl font-display font-bold text-accent mb-2">2004</div>
+                <div className="text-sm text-muted-foreground">In Business Since</div>
               </Card>
             </div>
           </div>

@@ -24,7 +24,7 @@ export default function BalconyClient() {
             <p className="text-base md:text-2xl text-sidebar-foreground/90 mb-6 md:mb-8 max-w-3xl leading-relaxed">
               Elevate your property with custom balcony railings and ironwork designed for beauty
               and built for safety. From ornamental Juliet balconies to full structural balcony systems,
-              every project is 100% code compliant. 20+ years of trusted craftsmanship.
+              every project is 100% code compliant. 25+ years of trusted craftsmanship.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mb-12">
               <PhoneLink tel={phone.tel}><Button size="lg" className="bg-accent hover:bg-accent/90 text-lg px-8 py-6 group"><Phone className="mr-2 w-6 h-6 group-hover:animate-bounce" />CALL NOW: {phone.display}</Button></PhoneLink>
@@ -32,9 +32,7 @@ export default function BalconyClient() {
             </div>
             <div className="flex flex-wrap gap-6 text-sm">
               <div className="flex items-center gap-2"><Shield className="w-5 h-5 text-accent" /><span>Licensed & Insured</span></div>
-              <div className="flex items-center gap-2"><Clock className="w-5 h-5 text-accent" /><span>20+ Years Experience</span></div>
-              <div className="flex items-center gap-2"><Award className="w-5 h-5 text-accent" /><span>Veteran Owned</span></div>
-              <div className="flex items-center gap-2 px-3 py-1 bg-accent/20 border-2 border-accent"><span className="font-display font-bold">10% MILITARY DISCOUNT</span></div>
+              <div className="flex items-center gap-2"><Clock className="w-5 h-5 text-accent" /><span>25+ Years Experience</span></div>
             </div>
           </div>
         </div>
@@ -42,11 +40,11 @@ export default function BalconyClient() {
 
       <section className="bg-accent text-accent-foreground py-20">
         <div className="container">
-          <h2 className="text-display text-4xl md:text-5xl text-center mb-16">WHY BOSTON TRUSTS KINGS IRONWORKS</h2>
+          <h2 className="text-display text-4xl md:text-5xl text-center mb-16">WHY BOSTON TRUSTS KING IRON WORKS</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
             <div><div className="text-6xl font-display font-black mb-2">200+</div><div className="text-lg">Balconies Completed</div></div>
             <div><div className="text-6xl font-display font-black mb-2">100%</div><div className="text-lg">Code Compliant</div></div>
-            <div><div className="text-6xl font-display font-black mb-2">20+</div><div className="text-lg">Years Licensed</div></div>
+            <div><div className="text-6xl font-display font-black mb-2">25+</div><div className="text-lg">Years Licensed</div></div>
             <div><div className="text-6xl font-display font-black mb-2">1:1</div><div className="text-lg">Custom Designed</div></div>
           </div>
         </div>

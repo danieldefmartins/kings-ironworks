@@ -58,10 +58,7 @@ export default function StructuralSteelClient() {
                 <span className="font-display font-bold">MADE IN USA</span>
               </div>
               <div className="flex items-center gap-2 px-4 py-2 bg-accent/20 border-2 border-accent">
-                <span className="font-display font-bold">10% MILITARY DISCOUNT</span>
-              </div>
-              <div className="flex items-center gap-2 px-4 py-2 bg-accent/20 border-2 border-accent">
-                <span className="font-display font-bold">20+ YEARS</span>
+                <span className="font-display font-bold">25+ YEARS</span>
               </div>
             </div>
           </div>
@@ -168,7 +165,7 @@ export default function StructuralSteelClient() {
       <section className="bg-accent text-accent-foreground py-20">
         <div className="container">
           <h2 className="text-display text-4xl md:text-5xl text-center mb-16">
-            WHY KINGS IRONWORKS FOR STRUCTURAL STEEL
+            WHY KING IRON WORKS FOR STRUCTURAL STEEL
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">

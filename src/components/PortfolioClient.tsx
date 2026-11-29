@@ -109,7 +109,7 @@ const ctaMessages: {
     icon: Sparkles,
     image: "/images/portfolio-organized/Staircases/Exterior-Entry/king-iron-works-staircase-exterior-porcelain-sunlit-entry.jpg",
   },
-  { headline: "Picture this at your home?", body: "20+ years of craftsmanship. Yours could be next.", cta: "Get a Free Quote", href: "/contact", icon: ArrowRight },
+  { headline: "Picture this at your home?", body: "25+ years of craftsmanship. Yours could be next.", cta: "Get a Free Quote", href: "/contact", icon: ArrowRight },
   { headline: "Ready to start?", body: "From conversation to masterpiece — we make it easy.", cta: "Book Appointment", href: "/contact", icon: Sparkles },
 ];
 

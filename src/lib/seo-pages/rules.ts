@@ -67,12 +67,4 @@ export const SRC = {
     label: "M.G.L. c. 40C §6 (Historic Districts Act)",
     url: "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40C/Section6",
   },
-  epaRrp: {
-    label: "U.S. EPA: Lead Renovation, Repair and Painting Program",
-    url: "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
-  },
-  maLeadSafe: {
-    label: "Mass. Department of Labor Standards: Lead-safe renovation for contractors",
-    url: "https://www.mass.gov/info-details/lead-safe-renovation-for-contractors",
-  },
 } as const;

@@ -4,7 +4,7 @@ import FenceClient from "./FenceClient";
 export const metadata: Metadata = {
   title: "Custom Iron Fence Fabrication & Installation | Boston MA",
   description:
-    "Custom iron fencing for security, ornamental & pool enclosures. Hand-forged in our Everett, MA shop. Licensed & insured. 20+ years. Call (617) 404-2589.",
+    "Custom iron fencing for security, ornamental & pool enclosures. Hand-forged in our Everett, MA shop. Licensed & insured. 25+ years. Call (617) 404-2589.",
   alternates: { canonical: "https://kingsironworks.com/fence" },
   openGraph: {
     title: "Custom Iron Fence Fabrication & Installation | King Iron Works",

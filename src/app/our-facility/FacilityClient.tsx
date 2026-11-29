@@ -21,7 +21,7 @@ import {
 import GHLFormPlaceholder from "@/components/GHLFormPlaceholder";
 
 const facilityImages = [
-  { src: "/images/portfolio-organized/Shop-Process/king-iron-works-shop-process-website-1.jpg", alt: "Kings Iron Works fabrication shop" },
+  { src: "/images/portfolio-organized/Shop-Process/king-iron-works-shop-process-website-1.jpg", alt: "King Iron Works fabrication shop" },
   { src: "/images/portfolio-organized/Shop-Process/king-iron-works-shop-process-website-2.jpg", alt: "Welding station in our Everett facility" },
   { src: "/images/portfolio-organized/Shop-Process/king-iron-works-shop-process-website-3.jpg", alt: "Professional welding equipment" },
   { src: "/images/portfolio-organized/Shop-Process/king-iron-works-shop-process-website-4.jpg", alt: "Powder coating booth" },
@@ -66,7 +66,7 @@ export default function FacilityClient() {
       {/* Hero Section */}
       <section className="relative min-h-[85vh] flex items-center bg-sidebar text-sidebar-foreground overflow-hidden pt-4">
         <div className="absolute inset-0 z-0">
-          <img src="/images/portfolio-organized/Shop-Process/king-iron-works-shop-interior-webp.webp" alt="Kings Iron Works fabrication facility in Everett, MA" className="w-full h-full object-cover opacity-40" />
+          <img src="/images/portfolio-organized/Shop-Process/king-iron-works-shop-interior-webp.webp" alt="King Iron Works fabrication facility in Everett, MA" className="w-full h-full object-cover opacity-40" />
         </div>
         <div className="container relative z-10">
           <div className="max-w-4xl">
@@ -93,7 +93,7 @@ export default function FacilityClient() {
             <div className="flex flex-wrap gap-6 text-sm">
               <div className="flex items-center gap-2"><Factory className="w-5 h-5 text-accent" /><span>15,000 SQ FT FACILITY</span></div>
               <div className="flex items-center gap-2"><Paintbrush className="w-5 h-5 text-accent" /><span>IN-HOUSE POWDER COATING</span></div>
-              <div className="flex items-center gap-2"><Clock className="w-5 h-5 text-accent" /><span>20+ YEARS</span></div>
+              <div className="flex items-center gap-2"><Clock className="w-5 h-5 text-accent" /><span>25+ YEARS</span></div>
             </div>
           </div>
         </div>
@@ -236,7 +236,7 @@ export default function FacilityClient() {
       {/* The Difference */}
       <section className="bg-accent text-accent-foreground py-24">
         <div className="container">
-          <h2 className="text-display text-4xl md:text-5xl text-center mb-16">THE KINGS IRON WORKS DIFFERENCE</h2>
+          <h2 className="text-display text-4xl md:text-5xl text-center mb-16">THE KING IRON WORKS DIFFERENCE</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             <Card className="p-8 border border-accent-foreground/20 bg-accent-foreground/10">
               <h3 className="text-heading text-2xl mb-4 flex items-center gap-3"><Award className="w-7 h-7" />Our Shop</h3>
@@ -246,7 +246,7 @@ export default function FacilityClient() {
                   "In-house powder coat paint booth",
                   "15,000 sq ft dedicated facility",
                   "Every piece quality-inspected before delivery",
-                  "20+ years of professional experience",
+                  "25+ years of professional experience",
                 ].map((item, i) => (
                   <li key={i} className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 flex-shrink-0" /><span>{item}</span></li>
                 ))}

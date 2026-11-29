@@ -126,7 +126,7 @@ export default function BlogClient() {
             HAVE A PROJECT IN MIND?
           </h2>
           <p className="text-sm md:text-xl mb-6 md:mb-8 max-w-2xl mx-auto opacity-90">
-            From fire escape inspections to custom ironwork, we bring 20+ years
+            From fire escape inspections to custom ironwork, we bring 25+ years
             of expertise to every project.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">

@@ -4,7 +4,7 @@ import BalconyClient from "./BalconyClient";
 export const metadata: Metadata = {
   title: "Custom Balcony Railing & Ironwork | Boston MA",
   description:
-    "Custom balcony railings, Juliet balconies & structural support. Ornamental designs, safety upgrades, code-compliant installation. 20+ years. Call (617) 404-2589.",
+    "Custom balcony railings, Juliet balconies & structural support. Ornamental designs, safety upgrades, code-compliant installation. 25+ years. Call (617) 404-2589.",
   alternates: { canonical: "https://kingsironworks.com/balcony" },
   openGraph: {
     title: "Custom Balcony Railing & Ironwork | King Iron Works",
