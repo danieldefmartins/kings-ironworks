@@ -89,7 +89,7 @@ export const LOCATIONS = [
     address: "Miami, Florida",
     phone: PHONE_NUMBERS.MIAMI,
     hours: "By Appointment",
-    description: "Bringing our 20+ years of ironwork expertise to South Florida.",
+    description: "Bringing our 25+ years of ironwork expertise to South Florida.",
     image: "/images/portfolio-organized/Gates/king-iron-works-gate-scroll-residential-84.jpg"
   },
   {

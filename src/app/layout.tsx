@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     template: "%s | King Iron Works",
   },
   description:
-    "Custom ironwork, fire escape installation & repair, structural steel, and historic restoration. 20+ years serving New England, New York & Florida. Licensed & insured.",
+    "Custom ironwork, fire escape installation & repair, structural steel, and historic restoration. 25+ years serving New England, New York & Florida. Licensed & insured.",
   keywords: [
     "custom ironwork",
     "fire escape repair",
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     siteName: "King Iron Works",
     title: "King Iron Works | Custom Ironwork & Fire Escape Specialists",
     description:
-      "Custom ironwork, fire escape installation & repair, structural steel, and historic restoration. 20+ years, 1000+ projects. Serving 9 states.",
+      "Custom ironwork, fire escape installation & repair, structural steel, and historic restoration. 25+ years, 1000+ projects. Serving 9 states.",
     images: [
       {
         url: "/images/og-default.jpg",
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "King Iron Works | Custom Ironwork & Fire Escape Specialists",
     description:
-      "Custom ironwork, fire escapes, structural steel, and historic restoration. 20+ years serving NE, NY & FL.",
+      "Custom ironwork, fire escapes, structural steel, and historic restoration. 25+ years serving NE, NY & FL.",
     images: ["/images/og-default.jpg"],
   },
   robots: {
@@ -138,7 +138,7 @@ export default function RootLayout({
               ],
               priceRange: "$$$",
               description:
-                "Custom ironwork, fire escape installation & repair, structural steel, and historic restoration. 20+ years serving New England, New York & Florida.",
+                "Custom ironwork, fire escape installation & repair, structural steel, and historic restoration. 25+ years serving New England, New York & Florida.",
               foundingDate: "2004",
               areaServed: [
                 { "@type": "State", name: "Massachusetts" },

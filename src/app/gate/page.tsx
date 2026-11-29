@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://kingsironworks.com/gate" },
   openGraph: {
     title: "Custom Iron Gate Design & Fabrication | King Iron Works",
-    description: "500+ gates fabricated. Driveway, pedestrian, garden & security gates. Hand-forged, 100% custom designs. 20+ years.",
+    description: "500+ gates fabricated. Driveway, pedestrian, garden & security gates. Hand-forged, 100% custom designs. 25+ years.",
     url: "https://kingsironworks.com/gate",
     images: [{ url: "/images/portfolio-organized/Gates/king-iron-works-gate-ornamental-black-gold-scrollwork.jpg", width: 1200, height: 630, alt: "Custom iron gate by King Iron Works" }],
   },

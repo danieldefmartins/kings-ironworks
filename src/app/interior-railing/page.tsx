@@ -4,7 +4,7 @@ import InteriorRailingClient from "./InteriorRailingClient";
 export const metadata: Metadata = {
   title: "Custom Interior Railing Design & Installation | Boston MA",
   description:
-    "Handcrafted interior railings for staircases, lofts & mezzanines. Modern cable systems, classic wrought iron, custom balusters. Licensed & insured. 20+ years. Call (617) 404-2589.",
+    "Handcrafted interior railings for staircases, lofts & mezzanines. Modern cable systems, classic wrought iron, custom balusters. Licensed & insured. 25+ years. Call (617) 404-2589.",
   alternates: {
     canonical: "https://kingsironworks.com/interior-railing",
   },

@@ -172,7 +172,7 @@ export default function HomeClient() {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
             {[
               {
-                number: "20+",
+                number: "25+",
                 label: "Years",
                 desc: "of expertise in custom ironwork",
               },

@@ -29,11 +29,10 @@ export default function MiamiClient() {
 
   const benefits = [
     "Serving Miami-Dade and Broward Counties",
-    "20+ years of ironwork expertise",
+    "25+ years of ironwork expertise",
     "Hurricane-rated materials and installation",
     "Licensed and fully insured in Florida",
     "Free on-site consultations",
-    "Veteran-owned business",
   ];
 
   return (
@@ -71,10 +70,10 @@ export default function MiamiClient() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-display text-4xl md:text-5xl mb-6">
-                WHY MIAMI TRUSTS KINGS IRONWORKS
+                WHY MIAMI TRUSTS KING IRON WORKS
               </h2>
               <p className="text-xl mb-8">
-                Bringing over 20 years of Boston-based ironwork excellence to South Florida.
+                Bringing over 25 years of Boston-based ironwork excellence to South Florida.
                 Our work meets Florida&apos;s strict building codes and withstands hurricanes, salt air, and extreme heat.
               </p>
 
@@ -97,7 +96,7 @@ export default function MiamiClient() {
 
             <div className="grid grid-cols-2 gap-4">
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
-                <div className="text-5xl font-display font-bold text-accent mb-2">20+</div>
+                <div className="text-5xl font-display font-bold text-accent mb-2">25+</div>
                 <div className="text-sm text-muted-foreground">Years of Experience</div>
               </Card>
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
@@ -109,8 +108,8 @@ export default function MiamiClient() {
                 <div className="text-sm text-muted-foreground">Fire Escape Certs</div>
               </Card>
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
-                <div className="text-5xl font-display font-bold text-accent mb-2">10%</div>
-                <div className="text-sm text-muted-foreground">Military Discount</div>
+                <div className="text-5xl font-display font-bold text-accent mb-2">2004</div>
+                <div className="text-sm text-muted-foreground">In Business Since</div>
               </Card>
             </div>
           </div>

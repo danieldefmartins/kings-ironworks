@@ -12,16 +12,19 @@ export default function WorcesterClient() {
   const services = [
     {
       title: "Fire Escape Services",
+      href: "/fire-escape/worcester",
       description: "Licensed installation, repairs, and 5-year certifications for Worcester properties",
       icon: Shield,
     },
     {
       title: "Historic Restoration",
+      href: "/building-restoration",
       description: "Preserving Worcester's architectural heritage with authentic ironwork restoration",
       icon: Award,
     },
     {
       title: "Custom Ironwork",
+      href: "/custom-ironwork",
       description: "Gates, railings, stairs, and decorative ironwork for Central Massachusetts homes and businesses",
       icon: Clock,
     },
@@ -29,11 +32,10 @@ export default function WorcesterClient() {
 
   const benefits = [
     "Serving Worcester and Central Massachusetts",
-    "20+ years of ironwork expertise",
+    "25+ years of ironwork expertise",
     "Licensed and fully insured",
     "Historic restoration specialists",
     "Free on-site consultations",
-    "Veteran-owned business",
   ];
 
   return (
@@ -49,7 +51,7 @@ export default function WorcesterClient() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {services.map((service, index) => (
-              <Link href="/services" key={index}>
+              <Link href={service.href} key={index}>
                 <Card className="p-8 border border-border hover:border-accent transition-colors cursor-pointer h-full">
                   <div className="w-16 h-16 bg-accent/10 flex items-center justify-center mb-6">
                     <service.icon className="w-8 h-8 text-accent" />
@@ -71,10 +73,10 @@ export default function WorcesterClient() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-display text-4xl md:text-5xl mb-6">
-                WHY WORCESTER TRUSTS KINGS IRONWORKS
+                WHY WORCESTER TRUSTS KING IRON WORKS
               </h2>
               <p className="text-xl mb-8">
-                For over 20 years, we&apos;ve been Central Massachusetts&apos; trusted ironwork specialists.
+                For over 25 years, we&apos;ve been Central Massachusetts&apos; trusted ironwork specialists.
                 From historic Main South triple-deckers to modern commercial projects, our craftsmanship stands the test of time.
               </p>
 
@@ -97,7 +99,7 @@ export default function WorcesterClient() {
 
             <div className="grid grid-cols-2 gap-4">
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
-                <div className="text-5xl font-display font-bold text-accent mb-2">20+</div>
+                <div className="text-5xl font-display font-bold text-accent mb-2">25+</div>
                 <div className="text-sm text-muted-foreground">Years of Experience</div>
               </Card>
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
@@ -109,8 +111,8 @@ export default function WorcesterClient() {
                 <div className="text-sm text-muted-foreground">Fire Escape Certs</div>
               </Card>
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
-                <div className="text-5xl font-display font-bold text-accent mb-2">10%</div>
-                <div className="text-sm text-muted-foreground">Military Discount</div>
+                <div className="text-5xl font-display font-bold text-accent mb-2">2004</div>
+                <div className="text-sm text-muted-foreground">In Business Since</div>
               </Card>
             </div>
           </div>

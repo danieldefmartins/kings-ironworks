@@ -4,11 +4,11 @@ import HomeClient from "@/components/HomeClient";
 export const metadata: Metadata = {
   title: "King Iron Works | Custom Ironwork & Fire Escape Specialists — Boston, MA",
   description:
-    "We make steel dance. Custom staircases, railings, gates, fire escapes, and structural steel. 20+ years of master craftsmanship serving 9 states from Everett, MA. Licensed & insured. Free assessment.",
+    "We make steel dance. Custom staircases, railings, gates, fire escapes, and structural steel. 25+ years of master craftsmanship serving 9 states from Everett, MA. Licensed & insured. Free assessment.",
   openGraph: {
     title: "King Iron Works | Custom Ironwork & Fire Escape Specialists",
     description:
-      "We make steel dance. Custom staircases, railings, gates, fire escapes, and structural steel. 20+ years, 1000+ projects. Serving 9 states.",
+      "We make steel dance. Custom staircases, railings, gates, fire escapes, and structural steel. 25+ years, 1000+ projects. Serving 9 states.",
     url: "https://kingsironworks.com",
     images: [
       {

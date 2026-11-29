@@ -29,11 +29,10 @@ export default function MaineClient() {
 
   const benefits = [
     "Serving all of Maine",
-    "20+ years of ironwork expertise",
+    "25+ years of ironwork expertise",
     "Coastal and cold-weather resistant materials",
     "Licensed and fully insured",
     "Free on-site consultations",
-    "Veteran-owned business",
   ];
 
   return (
@@ -74,7 +73,7 @@ export default function MaineClient() {
                 WHY MAINE TRUSTS KING IRON GROUP
               </h2>
               <p className="text-xl mb-8">
-                Bringing over 20 years of New England ironwork expertise to the Pine Tree State.
+                Bringing over 25 years of New England ironwork expertise to the Pine Tree State.
                 Our work stands the test of time — from coastal salt air to heavy snow and ice.
               </p>
 
@@ -97,7 +96,7 @@ export default function MaineClient() {
 
             <div className="grid grid-cols-2 gap-4">
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
-                <div className="text-5xl font-display font-bold text-accent mb-2">20+</div>
+                <div className="text-5xl font-display font-bold text-accent mb-2">25+</div>
                 <div className="text-sm text-muted-foreground">Years of Experience</div>
               </Card>
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
@@ -109,8 +108,8 @@ export default function MaineClient() {
                 <div className="text-sm text-muted-foreground">Fire Escape Certs</div>
               </Card>
               <Card className="p-6 bg-card text-card-foreground border border-border text-center">
-                <div className="text-5xl font-display font-bold text-accent mb-2">10%</div>
-                <div className="text-sm text-muted-foreground">Military Discount</div>
+                <div className="text-5xl font-display font-bold text-accent mb-2">2004</div>
+                <div className="text-sm text-muted-foreground">In Business Since</div>
               </Card>
             </div>
           </div>

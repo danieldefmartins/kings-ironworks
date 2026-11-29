@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Custom Structural Steel Fabrication | King Iron Works",
     description:
-      "State-of-the-art steel fabrication facility. Commercial & residential structural steel. American-made, in-house fabrication. 20+ years experience.",
+      "State-of-the-art steel fabrication facility. Commercial & residential structural steel. American-made, in-house fabrication. 25+ years experience.",
     url: "https://kingsironworks.com/structural-steel",
     images: [
       {

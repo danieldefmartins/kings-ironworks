@@ -21,6 +21,8 @@ interface CityLandingClientProps {
   stateFullName: string;
   services: ServiceItem[];
   towns: string[];
+  /** A city-specific fire escape page, when one exists (e.g. /fire-escape/lynn). */
+  fireEscapePath?: string;
 }
 
 export default function CityLandingClient({
@@ -29,6 +31,7 @@ export default function CityLandingClient({
   stateFullName,
   services,
   towns,
+  fireEscapePath = "/fire-escape",
 }: CityLandingClientProps) {
   const localPhone = useLocalPhone();
 
@@ -58,6 +61,14 @@ export default function CityLandingClient({
               </Card>
             ))}
           </div>
+          <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:justify-center">
+            <Link href={fireEscapePath} className="inline-flex min-h-11 items-center justify-center border-2 border-border px-5 font-display font-bold hover:border-accent">
+              Fire escape inspection &amp; repair <ArrowRight className="ml-2 h-4 w-4 text-accent" />
+            </Link>
+            <Link href="/building-restoration" className="inline-flex min-h-11 items-center justify-center border-2 border-border px-5 font-display font-bold hover:border-accent">
+              Railing, fence &amp; gate restoration <ArrowRight className="ml-2 h-4 w-4 text-accent" />
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -86,7 +97,7 @@ export default function CityLandingClient({
             </div>
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-background p-6 text-center">
-                <p className="font-display text-3xl font-bold text-accent">20+</p>
+                <p className="font-display text-3xl font-bold text-accent">25+</p>
                 <p className="text-sm text-foreground/60 mt-1">Years Experience</p>
               </div>
               <div className="bg-background p-6 text-center">

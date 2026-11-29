@@ -1,0 +1,37 @@
+// Generated from public/images/seo (480w and 960w WebP of King Iron Works' own photos).
+// [width480, height480, width960, height960]
+export const SEO_IMAGE_SIZES = {
+  "egress-stair-brick-walls-gate": [480, 643, 960, 1285],
+  "egress-stair-two-landings-brick": [480, 640, 960, 1280],
+  "exterior-stair-red-wall": [480, 640, 960, 1280],
+  "fence-diamond-gate-posts": [480, 360, 736, 552],
+  "fence-picket-brick-wall": [480, 360, 960, 720],
+  "fence-scroll-brick-curb": [480, 360, 960, 720],
+  "fire-escape-brick-alley-zigzag": [480, 640, 960, 1280],
+  "fire-escape-brick-drop-ladder": [480, 640, 960, 1280],
+  "fire-escape-caged-ladder": [480, 640, 960, 1280],
+  "fire-escape-four-story-apartment": [480, 640, 960, 1280],
+  "fire-escape-multi-level-red-brick": [480, 640, 960, 1280],
+  "fire-escape-rowhouse-rear": [480, 640, 960, 1280],
+  "fire-escape-spiral-finished": [480, 640, 960, 1280],
+  "fire-escape-spiral-install-scaffold": [480, 640, 960, 1280],
+  "fire-escape-stacked-balconies-brick": [480, 640, 960, 1280],
+  "fire-escape-two-level-rear-stair": [480, 640, 960, 1280],
+  "fire-escape-wood-frame-balconies": [480, 640, 960, 1280],
+  "fire-escape-zigzag-brick": [480, 640, 960, 1280],
+  "fire-escape-zigzag-closeup": [480, 640, 960, 1280],
+  "gate-arched-basement-brick": [480, 640, 960, 1280],
+  "gate-arched-courtyard": [480, 640, 960, 1280],
+  "gate-garden-scrollwork": [450, 600, 450, 600],
+  "gate-scroll-brick-entry": [480, 480, 960, 960],
+  "railing-brick-steps-yellow-house": [480, 640, 960, 1280],
+  "railing-picket-brick-steps": [480, 640, 960, 1280],
+  "railing-scroll-brick-steps": [480, 640, 960, 1280],
+  "railing-scroll-stone-detail": [480, 480, 960, 960],
+  "railing-scroll-white-colonial": [480, 640, 900, 1200],
+  "shop-everett-floor": [480, 268, 960, 536],
+  "shop-welder-at-work": [480, 640, 960, 1280],
+  "window-guard-brick": [480, 640, 960, 1280],
+} as const;
+
+export type SeoImageKey = keyof typeof SEO_IMAGE_SIZES;
