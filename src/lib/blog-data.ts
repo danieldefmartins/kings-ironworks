@@ -44,7 +44,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "compliance",
     ],
     content: `
-      <p>Massachusetts law mandates that building owners inspect and certify fire escapes every five years under <strong>Massachusetts State Building Code Section 1001.3.3</strong>. Despite this clear requirement, many property owners remain uncertain about certification timelines, who can legally perform inspections, and the consequences of falling out of compliance.</p>
+      <p>Massachusetts law mandates that building owners inspect and certify fire escapes every five years under the <strong>Massachusetts State Building Code (780 CMR, section 1001.3.2, the section Boston Inspectional Services cites)</strong>. Despite this clear requirement, many property owners remain uncertain about certification timelines, who can legally perform inspections, and the consequences of falling out of compliance.</p>
 
       <p>This guide covers everything you need to know to stay compliant in 2026 and beyond.</p>
 
@@ -131,7 +131,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <h2>Schedule Your Fire Escape Inspection</h2>
 
-      <p>King Iron Works is a <strong>Licensed Fire Escape Installer</strong> offering inspection, certification, and repair services across Massachusetts and Florida. With 20+ years of experience and a full fabrication facility, we handle everything from routine inspections to complete fire escape replacement.</p>
+      <p>King Iron Works is a <strong>Licensed Fire Escape Installer</strong> offering inspection, certification, and repair services across Massachusetts and Florida. With 20+ years of experience and a full fabrication facility, we handle everything from routine inspections to complete fire escape replacement. See <a href="/fire-escape/inspection-certification">fire escape inspection and certification</a> and our <a href="/fire-escape/boston">Boston</a> and <a href="/fire-escape/cambridge">Cambridge</a> pages.</p>
 
       <p>Contact us at <a href="tel:16174042589"><strong>+1 617-404-2589</strong></a> or <a href="mailto:info@kingsironworks.com"><strong>info@kingsironworks.com</strong></a> to schedule your inspection.</p>
     `,
@@ -203,7 +203,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <p>We know — peeling paint doesn't sound like a big deal. It sounds like a cosmetic issue, like something you'd get around to when the building gets its next facelift.</p>
 
-      <p>But on a fire escape, paint isn't decoration — it's protection. The <strong>Massachusetts State Building Code (Section 1001.3.1)</strong> specifically requires that fire escapes be maintained with weather-protecting products applied as often as necessary to keep them in safe condition. That protective coating is the barrier between the metal and moisture. When it fails, you're essentially watching the clock start on every other problem on this list.</p>
+      <p>But on a fire escape, paint isn't decoration — it's protection. A steel fire escape depends on its coating to stay sound, which is why we <a href="/fire-escape/painting-coating">check the steel before we paint</a>. That protective coating is the barrier between the metal and moisture. When it fails, you're essentially watching the clock start on every other problem on this list.</p>
 
       <p>Peeling, bubbling, cracking, or flaking paint — especially if you can see bare metal underneath — means that section of the fire escape is actively being attacked by the elements. Left alone, surface rust becomes deep corrosion, and deep corrosion becomes a structural problem.</p>
 
@@ -225,6 +225,7 @@ export const BLOG_POSTS: BlogPost[] = [
       </ol>
 
       <h2>How King Iron Works Handles Fire Escape Repairs</h2>
+      <p>The full list of repairs we make, and how we price them, is on our <a href="/fire-escape/repair">fire escape repair</a> page.</p>
 
       <p>We've seen every kind of fire escape problem imaginable — from minor rust touch-ups to full structural rebuilds on buildings that probably should have called us five years earlier.</p>
 
@@ -308,6 +309,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>The better approach is to work with a shop that understands the commission's requirements from the start — one that can document the original design, fabricate a period-accurate replacement, and present the work to the commission for approval before installation begins.</p>
 
       <h2>What Historic Ironwork Restoration Actually Involves</h2>
+      <p>Our <a href="/building-restoration/historic-ironwork">historic ironwork restoration</a> page sets out what the Beacon Hill, Back Bay and South End guidelines say about ironwork, with links to each commission's official document.</p>
 
       <p>Restoring historic ironwork isn't the same as building new ironwork. It requires a different set of skills, a different approach, and often a different set of tools. Here's what a typical restoration project looks like:</p>
 
@@ -387,7 +389,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <h2>What "Failed Inspection" Actually Means</h2>
 
-      <p>When a licensed inspector examines your fire escape under <strong>780 CMR Section 1001.3.3</strong> and determines it doesn't meet structural adequacy and safety standards, they cannot issue the certification affidavit. Instead, they'll produce a detailed report outlining every issue they found.</p>
+      <p>When a licensed inspector examines your fire escape under <strong>780 CMR section 1001.3.2</strong> and determines it doesn't meet structural adequacy and safety standards, they cannot issue the certification affidavit. Instead, they'll produce a detailed report outlining every issue they found.</p>
 
       <p>That report typically documents specific code violations with descriptions and photos — things like:</p>
 
@@ -461,6 +463,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>The good news is that every one of these issues is repairable. Most fire escapes — even those that have been significantly neglected — can be brought back to full compliance with the right work. Total replacement is rarely necessary unless the structure has been ignored for decades.</p>
 
       <h2>How King Iron Works Gets You Back in Compliance</h2>
+      <p>Boston's permit, affidavit and fee details are on our <a href="/fire-escape/boston">Boston fire escape page</a>; the repair process is on <a href="/fire-escape/repair">fire escape repair</a>.</p>
 
       <ul>
         <li><strong>One company, one process.</strong> We inspect, repair, fabricate replacement parts, and re-certify — all in-house. No juggling multiple vendors.</li>
@@ -1016,6 +1019,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>The practical implication: if you're planning any ironwork on a South End property, you need a fabricator who understands both the commission's requirements and the neighborhood's specific Victorian design vocabulary. Getting it wrong means doing it twice.</p>
 
       <h2>How We Approach South End Restoration</h2>
+      <p>See also <a href="/building-restoration/railing-restoration">railing restoration</a> and <a href="/building-restoration/wrought-iron-fence-gate-restoration">iron fence and gate restoration</a> for how the shop work is done.</p>
 
       <h3>Document What's There</h3>
 
@@ -1101,7 +1105,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <h3>5-Year Certification</h3>
 
-      <p>Per <a href="/blog/massachusetts-fire-escape-inspection-requirements-2026">780 CMR Section 1001.2.2</a>, all fire escapes must be examined, tested, and certified for structural adequacy every five years by a Massachusetts registered professional engineer or a licensed fire escape installer. The certification affidavit must be submitted to the local building official. This isn't optional — it's the law, and your building's Five-Year Inspection Plan depends on it.</p>
+      <p>Per <a href="/fire-escape/inspection-certification">780 CMR section 1001.3.2</a>, all fire escapes must be examined, tested, and certified for structural adequacy every five years by a Massachusetts registered professional engineer or a licensed fire escape installer. The certification affidavit must be submitted to the local building official. This isn't optional — it's the law, and your building's Five-Year Inspection Plan depends on it.</p>
 
       <h3>Structural Requirements</h3>
 
@@ -1120,6 +1124,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Fire escapes constructed of materials that require weather protection (which includes virtually all steel fire escapes) must have <a href="/blog/maintain-iron-railings-new-england-winters">protective coatings applied and maintained</a>. This means priming and painting on a regular cycle, not just at installation.</p>
 
       <h2>The Installation Process: What to Expect</h2>
+      <p>Photos of fire escapes we've built, and the steps from survey to sign-off, are on our <a href="/fire-escape/installation-replacement">new fire escape installation</a> page.</p>
 
       <p>Here's how a commercial fire escape installation typically unfolds from start to finish:</p>
 

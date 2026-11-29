@@ -47,7 +47,7 @@ export const RESTORATION_PAGES: SeoPage[] = [
       "We bring old iron and steel back: railings, fences, gates, window grilles, balcony rails, and the ornamental parts nobody sells anymore. Most pieces come off, get repaired and refinished in our Everett shop, and go back on with new anchors.",
     shortAnswer:
       "Rusted, loose or broken ironwork can usually be restored instead of replaced: we remove it, strip it to sound metal, repair or remake the damaged parts to match, refinish it, and reinstall it. When a piece is beyond saving, we build an exact replica in our shop. Text photos or call (617) 404-2589.",
-    hero: { key: "railing-scroll-granite-colonial", alt: "Black ornamental scroll iron railings on granite front steps of a white colonial house, by King Iron Works" },
+    hero: { key: "railing-scroll-white-colonial", alt: "Black ornamental scroll iron railings on granite front steps of a white colonial house, by King Iron Works" },
     serviceName: "Historic ironwork restoration",
     serviceType: "Ironwork restoration",
     sections: [
@@ -130,7 +130,7 @@ export const RESTORATION_PAGES: SeoPage[] = [
       "Stoop, stair, porch, ramp and balcony railings usually fail in the same places: where the posts meet stone or concrete, at old welds, and along the top rail. We take the railing off, rebuild what's failed in our shop, refinish it, and put it back with new anchors.",
     shortAnswer:
       "A wobbly or rusted iron railing can almost always be restored: the rotted post bases are cut out and replaced, cracked welds and loose pickets repaired, rust stripped and the railing refinished, then reinstalled into sound stone or concrete with new anchors.",
-    hero: { key: "railing-scroll-white-colonial", alt: "Black scroll iron railings on granite steps at the entrance of a white colonial house" },
+    hero: { key: "railing-scroll-brick-steps", alt: "Black iron railing with scroll panels on brick front steps" },
     serviceName: "Iron railing restoration and repair",
     serviceType: "Railing restoration",
     sections: [
@@ -330,7 +330,7 @@ export const RESTORATION_PAGES: SeoPage[] = [
       "A restoration lasts as long as its finish. Here's how old ironwork gets stripped, the finishes we offer, and how to choose between paint, galvanizing and powder coat for a railing, fence or gate in New England weather.",
     shortAnswer:
       "Old ironwork is stripped to clean metal (by abrasive blasting where the piece can take it, by hand and power tools where it can't), then finished. Our standard finish is primer and direct-to-metal paint. For the longest life outdoors, the steel is hot-dip galvanized first and then painted or powder coated.",
-    hero: { key: "railing-scroll-granite-colonial", alt: "Black ornamental iron scroll railings on granite steps after finishing" },
+    hero: { key: "railing-brick-steps-yellow-house", alt: "Black steel railing with curled ends on brick and granite front steps" },
     serviceName: "Ironwork stripping and refinishing",
     serviceType: "Metal refinishing",
     sections: [

@@ -3,6 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { NextRequest } from "next/server";
 import { POST } from "@/app/api/contact/route";
 import { resetFormCache } from "@/lib/crm360";
+import type { FormVariant } from "@/lib/seo-pages/types";
 import { NEEDS, buildQuickQuotePayload, photoTextHref, type QuickQuoteInput } from "./quick-quote";
 
 const fetchMock = vi.fn();
@@ -39,7 +40,8 @@ describe("quick quote form", () => {
     expect(body).toMatchObject({ phone: "", email: "pat@example.com" });
   });
 
-  it.each([...NEEDS["fire-escape"].map((n) => ["fire-escape", n.label]), ...NEEDS.restoration.map((n) => ["restoration", n.label])] as const)(
+  const cases: [FormVariant, string][] = (["fire-escape", "restoration"] as const).flatMap((v) => NEEDS[v].map((n): [FormVariant, string] => [v, n.label]));
+  it.each(cases)(
     "%s / %s is accepted by /api/contact and reaches 360",
     async (variant, need) => {
       const body = buildQuickQuotePayload({ ...base, variant, need, details: "" });

@@ -5,6 +5,7 @@ import CityLandingClient, { Award, Shield, Wrench, Clock } from "@/components/Ci
 export default function NorthShoreClient() {
   return (
     <CityLandingClient
+      fireEscapePath="/fire-escape/lynn"
       cityName="North Shore"
       stateName="MA"
       stateFullName="Massachusetts"

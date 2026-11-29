@@ -120,13 +120,13 @@ export const FIRE_ESCAPE_PAGES: SeoPage[] = [
         h2: "Fire escapes we have built",
         intro: "All of these were fabricated in our Everett shop and installed by our crew.",
         images: [
-          { key: "fire-escape-four-story-wood-frame", alt: "Four-story steel fire escape with stacked landings on the side of a wood-frame apartment building", caption: "Stacked landings, wood-frame building" },
+          { key: "fire-escape-four-story-apartment", alt: "Four-story steel fire escape with stacked landings on the side of an apartment building", caption: "Four stories, stacked landings" },
           { key: "fire-escape-brick-alley-zigzag", alt: "Tall black zigzag fire escape running up a narrow brick wall", caption: "Zigzag stair on a brick wall" },
           { key: "fire-escape-multi-level-red-brick", alt: "Multi-level steel fire escape with balconies on a red brick building", caption: "Balconies and stairs, red brick" },
           { key: "fire-escape-spiral-finished", alt: "Black exterior spiral fire escape stair rising beside a three-story house", caption: "Exterior spiral egress stair" },
-          { key: "fire-escape-zigzag-between-buildings", alt: "Black steel egress stair between two buildings with landings at each floor", caption: "Rear egress stair" },
-          { key: "fire-escape-three-story-wood-house", alt: "Three-story black fire escape with landings on a gray wood-frame house", caption: "Three-family house" },
-          { key: "fire-escape-brick-multi-story", alt: "Steel fire escape with landings climbing a multi-story brick building", caption: "Multi-story brick building" },
+          { key: "egress-stair-two-landings-brick", alt: "Black steel stair with two landings beside a brick building", caption: "Two-landing stair" },
+          { key: "exterior-stair-red-wall", alt: "Long black steel exterior stair rising to a landing against a red wall", caption: "Exterior stair to a landing" },
+          { key: "egress-stair-brick-walls-gate", alt: "Black steel stair with railings between brick walls, ending at a gate", caption: "Stair between brick walls" },
           { key: "fire-escape-two-level-rear-stair", alt: "Two-level black steel rear stair and landing at a brick building", caption: "Two-level rear stair" },
         ],
       },
@@ -187,7 +187,7 @@ export const FIRE_ESCAPE_PAGES: SeoPage[] = [
       "Massachusetts requires existing fire escapes to be examined and certified every five years. Here is what that inspection covers, how it gets filed in Boston and Cambridge, and what happens when something doesn't pass.",
     shortAnswer:
       "Every five years, someone qualified has to examine (and, where needed, test) each fire escape and certify it, and the affidavit goes to your city's building department. In Boston that person is a registered professional engineer or a licensed fire escape installer. If anything fails, it is repaired and re-checked before the affidavit is filed.",
-    hero: { key: "fire-escape-brick-drop-ladder", alt: "Black steel fire escape with balcony and drop ladder on an older brick apartment building" },
+    hero: { key: "fire-escape-brick-drop-ladder", alt: "Black steel fire escape with balconies and a ladder on an older brick apartment building" },
     serviceName: "Fire escape inspection and five-year certification",
     serviceType: "Fire escape inspection",
     sections: [
@@ -348,7 +348,7 @@ export const FIRE_ESCAPE_PAGES: SeoPage[] = [
       "Paint is what keeps a fire escape from rusting away between inspections. We paint them as ironworkers: the steel gets checked first, the rust comes off, and the coating goes on bare, clean metal.",
     shortAnswer:
       "A good fire escape paint job is mostly prep: remove loose rust and paint, treat and prime bare steel, then topcoat. Before any of that, we check the steel, because paint can hide parts that have rusted through. On older buildings, old paint layers may contain lead and are handled under lead-safe rules.",
-    hero: { key: "fire-escape-four-story-wood-frame", alt: "Freshly finished black steel fire escape with landings on four floors of a wood-frame building" },
+    hero: { key: "fire-escape-four-story-apartment", alt: "Black steel fire escape with landings on four floors of an apartment building" },
     serviceName: "Fire escape painting and coating",
     serviceType: "Fire escape painting",
     sections: [
@@ -359,7 +359,7 @@ export const FIRE_ESCAPE_PAGES: SeoPage[] = [
           "A fresh coat makes a fire escape look new, and that's the risk: paint can cover a bracket that has lost half its thickness or a platform bar that's rusted through on the underside. Painters aren't asked to judge that. We are. Before we paint, we go over the fire escape the way an inspection would and tell you about anything that needs repair first.",
           "If your five-year certification is coming up, do it in this order: inspection, repairs, then paint. Painting first means scraping again around every repair. See [inspection and certification](/fire-escape/inspection-certification).",
         ],
-        aside: { key: "fire-escape-balcony-stack-stair", alt: "Stacked black fire escape balconies with a connecting stair on a brick building" },
+        aside: { key: "fire-escape-wood-frame-balconies", alt: "Black steel fire escape balconies and stairs on a gray wood-frame building" },
       },
       {
         kind: "steps",
@@ -456,12 +456,12 @@ export const FIRE_ESCAPE_PAGES: SeoPage[] = [
         h2: "New fire escapes and egress stairs we've installed",
         images: [
           { key: "fire-escape-spiral-finished", alt: "Completed black exterior spiral egress stair beside a three-story house", caption: "Exterior spiral" },
-          { key: "fire-escape-four-story-wood-frame", alt: "Four-story steel fire escape with landings on a wood-frame building", caption: "Four stories, stacked landings" },
+          { key: "fire-escape-four-story-apartment", alt: "Four-story steel fire escape with landings on an apartment building", caption: "Four stories, stacked landings" },
           { key: "fire-escape-zigzag-brick", alt: "Black steel zigzag fire escape on a brick apartment building", caption: "Zigzag stair, brick building" },
-          { key: "fire-escape-three-story-wood-house", alt: "Three-story black fire escape on a gray wood-frame house", caption: "Three-family house" },
+          { key: "exterior-stair-red-wall", alt: "Long black steel exterior stair rising to a landing against a red wall", caption: "Exterior stair to a landing" },
           { key: "fire-escape-rowhouse-rear", alt: "Steel rear stairs and landings at the back of a brick rowhouse", caption: "Rowhouse rear stair" },
           { key: "fire-escape-caged-ladder", alt: "Black steel fixed ladder with safety cage on the side of a building", caption: "Caged access ladder" },
-          { key: "fire-escape-zigzag-between-buildings", alt: "Black steel egress stair with landings between two buildings", caption: "Rear egress stair" },
+          { key: "egress-stair-two-landings-brick", alt: "Black steel stair with two landings beside a brick building", caption: "Two-landing stair" },
           { key: "fire-escape-two-level-rear-stair", alt: "Two-level black steel rear stair and landing at a brick building", caption: "Two-level stair" },
         ],
       },

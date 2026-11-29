@@ -27,6 +27,8 @@ export function rich(text: string): ReactNode {
 export function Photo({ img, sizes, eager = false, className = "" }: { img: SeoImage; sizes: string; eager?: boolean; className?: string }) {
   const [w1, h1, w2] = SEO_IMAGE_SIZES[img.key];
   return (
+    // Pre-sized 480/960 WebP files with fixed width/height, so next/image's optimizer isn't needed.
+    // eslint-disable-next-line @next/next/no-img-element
     <img
       src={`/images/seo/${img.key}-480.webp`}
       srcSet={`/images/seo/${img.key}-480.webp ${w1}w, /images/seo/${img.key}-960.webp ${w2}w`}
@@ -192,7 +194,7 @@ export default function ServicePage({ page, siblings }: { page: SeoPage; sibling
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd(page)) }} />
 
       <section className="bg-sidebar text-sidebar-foreground">
-        <div className="container py-10 md:py-16">
+        <div className="container pt-24 pb-10 md:pb-16 lg:pt-36">
           <nav aria-label="Breadcrumb" className="mb-6 text-sm text-sidebar-foreground/70">
             <ol className="flex flex-wrap gap-x-2">
               {crumbs.map((c, k) => (
@@ -238,7 +240,7 @@ export default function ServicePage({ page, siblings }: { page: SeoPage; sibling
           <div className="text-foreground">
             <h2 className="mb-2 text-3xl text-sidebar-foreground md:text-4xl">{page.form.heading}</h2>
             <p className="mb-6 max-w-xl text-sidebar-foreground/80">
-              Six quick fields. We call or text back during business hours, Monday to Friday, 7 AM to 5 PM.
+              A short form. We call or text back during business hours, Monday to Friday, 7 AM to 5 PM.
             </p>
             <QuickQuoteForm variant={page.form.variant} pagePath={page.path} pageLabel={page.shortName}
               need={page.form.need} submitLabel={page.form.heading} />

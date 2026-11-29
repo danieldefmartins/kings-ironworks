@@ -42,6 +42,8 @@ export default function Footer() {
             <ul className="space-y-2">
               {[
                 { href: "/services", label: "Services" },
+                { href: "/fire-escape", label: "Fire Escapes" },
+                { href: "/building-restoration", label: "Ironwork Restoration" },
                 { href: "/portfolio", label: "Portfolio" },
                 { href: "/blog", label: "Blog" },
                 { href: "/locations", label: "Our Facility" },

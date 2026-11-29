@@ -12,16 +12,19 @@ export default function WorcesterClient() {
   const services = [
     {
       title: "Fire Escape Services",
+      href: "/fire-escape/worcester",
       description: "Licensed installation, repairs, and 5-year certifications for Worcester properties",
       icon: Shield,
     },
     {
       title: "Historic Restoration",
+      href: "/building-restoration",
       description: "Preserving Worcester's architectural heritage with authentic ironwork restoration",
       icon: Award,
     },
     {
       title: "Custom Ironwork",
+      href: "/custom-ironwork",
       description: "Gates, railings, stairs, and decorative ironwork for Central Massachusetts homes and businesses",
       icon: Clock,
     },
@@ -49,7 +52,7 @@ export default function WorcesterClient() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {services.map((service, index) => (
-              <Link href="/services" key={index}>
+              <Link href={service.href} key={index}>
                 <Card className="p-8 border border-border hover:border-accent transition-colors cursor-pointer h-full">
                   <div className="w-16 h-16 bg-accent/10 flex items-center justify-center mb-6">
                     <service.icon className="w-8 h-8 text-accent" />

@@ -32,7 +32,7 @@ export const CITY_PAGES: SeoPage[] = [
       "Boston has thousands of fire escapes, on brick walk-ups in the North End, Back Bay and South End and on wood triple-deckers in Dorchester and Jamaica Plain. Our shop is across the river in Everett, and here's what Boston asks of owners and how we handle it.",
     shortAnswer:
       "Boston Inspectional Services requires fire escapes, balconies and exterior bridges to be inspected and registered every five years. A licensed fire escape installer or registered professional engineer does the inspection, and the affidavit is filed with ISD with a $50 fee. Repairs go under a Short-Form Permit; a new fire escape needs a Long-Form Permit.",
-    hero: { key: "fire-escape-brick-multi-story", alt: "Black steel fire escape with landings on a multi-story brick building of the kind common in Boston" },
+    hero: { key: "fire-escape-brick-alley-zigzag", alt: "Tall black steel zigzag fire escape on a narrow brick wall between buildings" },
     serviceName: "Fire escape inspection and repair in Boston",
     serviceType: "Fire escape contractor",
     areaServed: ["Boston"],
@@ -112,7 +112,7 @@ export const CITY_PAGES: SeoPage[] = [
       "Cambridge follows the state's five-year rule but takes the certification on its own affidavit form. A lot of its fire escapes are on older multi-family houses and brick apartment buildings, and some sit in historic districts where the Historical Commission reviews exterior work.",
     shortAnswer:
       "Cambridge fire escapes need the Massachusetts five-year examination and certification, filed with Cambridge Inspectional Services on the city's fire escape and fire balcony affidavit. If the building is in a historic district, check with the Cambridge Historical Commission before exterior repairs or changes.",
-    hero: { key: "fire-escape-three-story-wood-house", alt: "Three-story black steel fire escape with landings on a wood-frame multi-family house" },
+    hero: { key: "fire-escape-wood-frame-balconies", alt: "Black steel fire escape balconies and stairs on a wood-frame multi-family building" },
     serviceName: "Fire escape inspection and repair in Cambridge",
     serviceType: "Fire escape contractor",
     areaServed: ["Cambridge"],
@@ -167,7 +167,7 @@ export const CITY_PAGES: SeoPage[] = [
       "Somerville is triple-decker country: wood-frame three-family houses with exterior stairs, landings and fire escapes at the back and sides. Our shop is the next town over in Everett, so Somerville jobs are close to home for us.",
     shortAnswer:
       "Somerville fire escapes fall under the Massachusetts five-year examination and certification, and Somerville's Inspectional Services Building Division inspects fire escapes as part of its field inspections. If yours is due, failed or rusting, text photos to (617) 404-2589.",
-    hero: { key: "fire-escape-four-story-wood-frame", alt: "Steel fire escape with stacked landings on a wood-frame multi-family building" },
+    hero: { key: "fire-escape-four-story-apartment", alt: "Steel fire escape with stacked landings on a four-story apartment building" },
     serviceName: "Fire escape inspection and repair in Somerville",
     serviceType: "Fire escape contractor",
     areaServed: ["Somerville"],
@@ -188,7 +188,7 @@ export const CITY_PAGES: SeoPage[] = [
           "On a wood triple-decker, the fire escape or rear stair is fastened to wood framing, not brick. The steel itself is often in better shape than its connections: lag bolts and ledgers that have loosened or rotted, landings that have started to tilt away from the house. Steel stairs and landings rust first where water sits, at the bottom of stringers and in the corners of platforms.",
           "We check the steel and its connections together, and if the framing behind a connection is rotten, we tell you, so your carpenter can repair it before we re-fasten.",
         ],
-        aside: { key: "fire-escape-three-story-wood-house", alt: "Three-story black fire escape on a gray wood-frame house" },
+        aside: { key: "fire-escape-spiral-finished", alt: "Black exterior spiral stair beside wood-frame houses" },
       },
       {
         kind: "steps",
@@ -246,7 +246,7 @@ export const CITY_PAGES: SeoPage[] = [
           "Loose handrails and guards on rear stairs and porches, rusted stair stringers and landings, missing pickets, and fire escape platforms and ladders that haven't been looked at in years. Most of it is repair, done with parts made in our shop.",
           "We're working on the North Shore now: two fire escapes in Peabody are on our schedule to be restored, with new members, treads and railings where needed, then primer and paint.",
         ],
-        aside: { key: "fire-escape-brick-alley-zigzag", alt: "Tall black zigzag fire escape on a narrow brick wall" },
+        aside: { key: "egress-stair-two-landings-brick", alt: "Black steel stair with two landings beside a brick building" },
       },
       { kind: "cases", h2: "Nearby on our schedule", cases: [PEABODY_CASE] },
     ],
@@ -296,7 +296,7 @@ export const CITY_PAGES: SeoPage[] = [
           "The items on Worcester's list are the ones that fail most: fire escape platforms and ladders, porch guards that are too low or loose, stair handrails, and exits that are blocked. Fixing them before the inspector's visit is cheaper than a re-inspection.",
           "Send us photos of each fire escape, porch and rear stair, and we'll tell you what we'd fix and what looks fine. For larger buildings we come out and walk it with you. See also our [Worcester page](/worcester).",
         ],
-        aside: { key: "fire-escape-zigzag-between-buildings", alt: "Black steel egress stair with landings between two buildings" },
+        aside: { key: "fire-escape-zigzag-closeup", alt: "Close view of black steel fire escape stairs and landings on a brick building" },
       },
     ],
     faqs: [
