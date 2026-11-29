@@ -226,7 +226,8 @@ export default function ServicePage({ page, siblings }: { page: SeoPage; sibling
               </div>
             </div>
             <figure className="hidden lg:block border border-sidebar-border">
-              <Photo img={page.hero} sizes="380px" eager className="aspect-[3/4]" />
+              {/* Desktop-only photo; lazy so phones (where it is hidden) never download it. */}
+              <Photo img={page.hero} sizes="380px" className="aspect-[3/4]" />
               {page.hero.caption && <figcaption className="p-3 text-sm text-sidebar-foreground/70">{page.hero.caption}</figcaption>}
             </figure>
           </div>

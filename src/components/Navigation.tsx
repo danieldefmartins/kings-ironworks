@@ -122,6 +122,8 @@ export default function Navigation() {
               variant="ghost"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="text-white hover:text-white/80"
+              aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+              aria-expanded={mobileMenuOpen}
             >
               {mobileMenuOpen ? <X className="w-7 h-7" /> : <Menu className="w-7 h-7" />}
             </Button>

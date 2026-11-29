@@ -18,6 +18,8 @@ export default function Footer() {
             <img
               src="/logo.png"
               alt="King Iron Works"
+              loading="lazy"
+              decoding="async"
               className="h-12 sm:h-16 w-auto object-contain mb-4"
             />
             <p className="text-sidebar-foreground/70 text-sm leading-relaxed mb-4">
