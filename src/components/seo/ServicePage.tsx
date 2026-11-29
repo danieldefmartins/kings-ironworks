@@ -190,7 +190,7 @@ export default function ServicePage({ page, siblings }: { page: SeoPage; sibling
   const crumbs = breadcrumbs(page);
   const textHref = photoTextHref(page.form.variant, "", "");
   return (
-    <>
+    <main id="main">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd(page)) }} />
 
       <section className="bg-sidebar text-sidebar-foreground">
@@ -317,6 +317,6 @@ export default function ServicePage({ page, siblings }: { page: SeoPage; sibling
           )}
         </div>
       </section>
-    </>
+    </main>
   );
 }

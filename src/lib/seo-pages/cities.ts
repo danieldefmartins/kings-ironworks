@@ -73,7 +73,7 @@ export const CITY_PAGES: SeoPage[] = [
         h2: "How we handle a Boston fire escape",
         steps: [
           { title: "Photos or a visit", text: "Text photos and any ISD notice to (617) 404-2589, or book an inspection." },
-          { title: "Inspect every component", text: "Anchors, brackets, platforms, stairs, guards and ladders, with photos." },
+          { title: "Inspect every component", text: "Anchors, brackets, platforms, stairs, guards and ladders, with photos. King Iron Works is a licensed fire escape installer." },
           { title: "Itemized quote", text: "Each repair priced on its own; required items separated from recommendations." },
           { title: "Permit and repairs", text: "Repairs under a Short-Form Permit, with parts made in our Everett shop." },
           { title: "Paint", text: "Rust and loose paint removed, then primer and paint." },

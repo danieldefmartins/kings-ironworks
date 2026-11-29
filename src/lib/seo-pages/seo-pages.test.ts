@@ -78,7 +78,7 @@ describe("fire escape and restoration pages", () => {
   });
 
   it("say King Iron Works is a licensed fire escape installer where certification comes up", () => {
-    for (const path of ["/fire-escape", "/fire-escape/inspection-certification"]) {
+    for (const path of ["/fire-escape", "/fire-escape/inspection-certification", "/fire-escape/boston"]) {
       expect(JSON.stringify(getSeoPage(path))).toContain("King Iron Works is a licensed fire escape installer.");
     }
   });
