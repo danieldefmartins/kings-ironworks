@@ -65,16 +65,25 @@ describe("fire escape and restoration pages", () => {
     }
   });
 
-  it("hide job notes until the owner approves them, but keep the code path", () => {
-    expect(SHOW_JOB_NOTES).toBe(false);
-    expect(ALL_SEO_PAGES.flatMap((p) => p.sections).some((s) => s.kind === "cases")).toBe(false);
+  it("show job notes by town (owner, 11/29), and keep the switch working", () => {
+    expect(SHOW_JOB_NOTES).toBe(true);
+    const cases = ALL_SEO_PAGES.flatMap((p) => p.sections).flatMap((s) => (s.kind === "cases" ? s.cases : []));
+    expect(cases.length).toBeGreaterThan(0);
+    for (const c of cases) expect(c.place).toMatch(/^[A-Z][a-z]+(, MA)?$/);
     const hub = RESTORATION_PAGES[0];
-    expect(withJobNotes(hub, true).sections.some((s) => s.kind === "cases")).toBe(true);
+    expect(withJobNotes(hub, false).sections.some((s) => s.kind === "cases")).toBe(false);
   });
 
-  it("make no license, lead-paint, veteran or job-record claims (owner, 11/29)", () => {
-    expect(json).not.toMatch(/lead[- ]safe|lead paint|\blead\b|Labor Standards|veteran|military|Westwood|Peabody fire escapes|replica fence|job records|on our schedule/i);
+  it("make no license, lead-paint or veteran claims (owner, 11/29)", () => {
+    expect(json).not.toMatch(/lead[- ]safe|lead paint|\blead\b|Labor Standards|veteran|military/i);
     expect(json).not.toMatch(/in-house (blast|galvaniz|powder)|sent out|outsourc|goes for coating|taken in/i);
+  });
+
+  it("mention jobs by town in the page text", () => {
+    expect(json).toContain("two fire escapes in Peabody are on our schedule");
+    expect(json).toContain("We've worked in Cambridge on railings");
+    expect(json).toContain("Our Boston replica fence");
+    expect(json).toContain("our Westwood scroll railing restoration");
   });
 
   it("say King Iron Works is a licensed fire escape installer where certification comes up", () => {

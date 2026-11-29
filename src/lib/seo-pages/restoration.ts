@@ -40,7 +40,7 @@ export const RESTORATION_PAGES: SeoPage[] = [
     shortName: "Ironwork Restoration",
     title: "Historic Iron Restoration in Boston: Railings, Fences, Gates",
     description:
-      "Iron railing, fence and gate restoration in Greater Boston: rust removal, weld repair, replica parts and refinishing in our Everett shop. Call (617) 404-2589.",
+      "Iron railing, fence and gate restoration in Greater Boston: rust removal, weld repair, replica parts and refinishing in our Everett shop. Real jobs inside.",
     eyebrow: "Ironwork restoration · Boston & Massachusetts",
     h1: "Historic Iron Railing, Fence & Gate Restoration",
     intro:
@@ -84,7 +84,7 @@ export const RESTORATION_PAGES: SeoPage[] = [
         kind: "prose",
         h2: "The metal is our part of the job",
         body: [
-          "We're ironworkers. We do the railings, fences, gates, grilles, fire escapes and structural steel. When a restoration also needs masonry, roofing or carpentry, we work alongside your mason, roofer or general contractor, for example taking a railing off so the roofers can work and putting it back when they're done.",
+          "We're ironworkers. We do the railings, fences, gates, grilles, fire escapes and structural steel. When a restoration also needs masonry, roofing or carpentry, we work alongside your mason, roofer or general contractor: the bay window railing in Boston above is coming off so the roofers can work, and goes back on when they're done.",
           "Our shop is in Everett, so we work all over Greater Boston, including Beacon Hill, Back Bay, the South End, Jamaica Plain, Hyde Park, Cambridge, Somerville, Brookline, Newton, Malden, Revere and the [North Shore](/north-shore).",
         ],
         aside: { key: "shop-everett-floor", alt: "King Iron Works fabrication shop floor in Everett, MA with steel work in progress" },
@@ -108,7 +108,7 @@ export const RESTORATION_PAGES: SeoPage[] = [
     faqs: [
       { q: "Can old wrought iron railings be restored?", a: "Usually, yes. Rust and failed paint are removed, broken welds and loose posts repaired, rotted sections replaced, then the railing is refinished and reinstalled with new anchors. See [railing restoration](/building-restoration/railing-restoration)." },
       { q: "Do you restore cast iron fences?", a: "Yes. Cast iron is brittle and doesn't weld like steel, so broken castings are usually replaced with matching parts and fastened mechanically. See [fence and gate restoration](/building-restoration/wrought-iron-fence-gate-restoration)." },
-      { q: "Can you make a replica of a missing piece?", a: "Yes. We measure and photograph the surviving pieces and build matching sections in our shop, down to ball-top posts and cast bases." },
+      { q: "Can you make a replica of a missing piece?", a: "Yes. We measure and photograph the surviving pieces and build matching sections in our shop. Our Boston replica fence above, with ball-top posts and cast bases, was made to match its historic district." },
       { q: "Do you do masonry or full building restoration?", a: "No. We do the metal. When the job also needs masonry, roofing or carpentry, we coordinate with the trade or general contractor doing that part." },
       { q: "How much does iron restoration cost?", a: "It depends on how much metal has to be replaced, whether it comes off for shop work, the finish you choose, and access. We price from photos where we can and itemize every line." },
     ],
@@ -233,7 +233,7 @@ export const RESTORATION_PAGES: SeoPage[] = [
     faqs: [
       { q: "Can a sagging iron gate be fixed?", a: "Yes. Sag comes from worn hinges, a leaning post or a racked frame. We replace the hinges, straighten and brace the frame, and reset the post if needed." },
       { q: "Can cast iron be welded?", a: "Not like steel. Cast iron is brittle and cracks easily under welding heat, so broken cast pieces are usually replaced with matching parts and fastened mechanically." },
-      { q: "Can you match my old fence?", a: "Yes. We measure and copy the existing pickets, rails, posts and finials and build matching sections." },
+      { q: "Can you match my old fence?", a: "Yes. We measure and copy the existing pickets, rails, posts and finials and build matching sections. Our Boston replica fence was made to match its historic district." },
       { q: "Do you work on automatic gates?", a: "We do the ironwork and mechanical repairs: frames, hinges, posts, latches, rust and paint. Motors, control boards and line-voltage electrical work are done by a gate operator or electrical company." },
       { q: "Do you serve Hyde Park, Newton and Brookline?", a: "Yes. We work across Greater Boston from our shop in Everett." },
     ],
@@ -265,7 +265,7 @@ export const RESTORATION_PAGES: SeoPage[] = [
         h2: "Repair in kind",
         body: [
           "The first rule on old ironwork is to keep what's there. Original pickets, scrolls, castings and rails are repaired before anything is replaced. Where a piece is lost or rusted beyond saving, the replacement copies the original's pattern, size and profile, so the finished railing or fence reads as one piece.",
-          "Replicas are made the same way: we measure and photograph the surviving pickets, posts, castings and finials, and copy them. See [fence and gate restoration](/building-restoration/wrought-iron-fence-gate-restoration).",
+          "That's how our [Boston replica fence](/building-restoration/wrought-iron-fence-gate-restoration) was made: wrought iron pickets, ball-top posts and cast bases, matched to the historic district it stands in.",
         ],
         aside: { key: "railing-scroll-stone-detail", alt: "Close-up of black iron scrollwork on a railing beside a stone wall" },
       },
@@ -299,7 +299,7 @@ export const RESTORATION_PAGES: SeoPage[] = [
     ],
     faqs: [
       { q: "Do I need approval to restore ironwork in Beacon Hill, Back Bay or the South End?", a: "Generally yes. Each of these districts reviews exterior work visible from a public way before it starts, and the South End's standards count repair and painting as alterations. Check with the commission for your district; we can prepare the photos and shop drawings they ask for." },
-      { q: "Can you make an exact replica of my historic fence or railing?", a: "Yes. We copy the pattern, size and profile from the surviving pieces." },
+      { q: "Can you make an exact replica of my historic fence or railing?", a: "Yes. We copy the pattern, size and profile from the surviving pieces. Our Boston replica fence with ball-top posts and cast bases was made to match its historic district." },
       { q: "Should historic ironwork be sandblasted?", a: "Sometimes, carefully. Blasting cleans iron fast but can damage fine detail and the stone, brick or wood next to it, so we choose the method piece by piece, and often take pieces off to strip them." },
       { q: "What color should historic ironwork be painted?", a: "Black is most common in Boston, but not universal. Some commissions have a say on color, so check with yours." },
       { q: "Do you restore balcony railings and window grilles too?", a: "Yes. Balcony rails, window grilles, stoop railings, fences, gates and fire escapes." },
@@ -341,7 +341,7 @@ export const RESTORATION_PAGES: SeoPage[] = [
         items: [
           { title: "Primer + DTM paint", text: "Our standard finish: a rust-inhibiting primer and a direct-to-metal industrial topcoat. Easy to touch up and repaint later." },
           { title: "Hot-dip galvanizing", text: "The steel is dipped in molten zinc, inside and out. The zinc corrodes before the steel does. Plain galvanizing is gray." },
-          { title: "Galvanizing + paint", text: "Galvanized first, then painted black or any color." },
+          { title: "Galvanizing + paint", text: "Galvanized first, then painted black or any color. This is the finish on our Westwood scroll railing restoration." },
           { title: "Powder coating", text: "A baked-on powder finish: hard, even and available in many colors. It must be cured in an oven, so the piece comes off for it." },
           { title: "Galvanizing + powder coat", text: "Both together for the longest-lasting color finish outdoors. The parts are prepared specially so the powder bonds to the zinc." },
           { title: "Touch-up and maintenance", text: "Whatever the finish, chips get touched up before rust spreads. Paint is the easiest to touch up yourself." },
@@ -363,7 +363,7 @@ export const RESTORATION_PAGES: SeoPage[] = [
       { q: "Can you powder coat a railing that's already installed?", a: "No. Powder has to be baked in an oven, so the railing comes off, is coated, and is reinstalled. Paint can be applied in place." },
       { q: "Should I sandblast my wrought iron fence?", a: "Blasting works well on sturdy pieces but can damage fine detail and nearby stone or brick. We choose the stripping method piece by piece." },
       { q: "What is DTM paint?", a: "Direct-to-metal: an industrial paint formulated to bond to metal and resist rust. It's our standard finish, over primer." },
-      { q: "Can galvanized steel be painted black?", a: "Yes, with the right preparation: the zinc surface is prepared so the paint bonds, then it's painted black or any color." },
+      { q: "Can galvanized steel be painted black?", a: "Yes, with the right preparation. Our Westwood railing restoration was hot-dip galvanized and then painted black over the zinc." },
     ],
     related: [{ href: "/building-restoration/railing-restoration", label: "Railing restoration", text: "Repairing railings before they're refinished." }, { href: "/building-restoration/wrought-iron-fence-gate-restoration", label: "Fence & gate restoration", text: "Fences and gates, stripped and refinished." }, { href: "/fire-escape/painting-coating", label: "Fire escape painting", text: "Painting fire escapes in place." }, LINKS.winter, LINKS.wroughtVsSteel, { href: "/exterior-railing", label: "Exterior railings", text: "New railings with galvanized or powder-coated finishes." }],
     form: { variant: "restoration", heading: "Get a refinishing quote", need: "Strip and refinish (paint, galvanize, powder coat)" },

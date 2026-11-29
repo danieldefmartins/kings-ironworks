@@ -133,6 +133,7 @@ export const CITY_PAGES: SeoPage[] = [
         h2: "Cambridge buildings",
         body: [
           "Much of what we see in Cambridge is wood-frame two- and three-family houses with exterior stairs and landings at the back, and brick apartment buildings with stair-type fire escapes. On wood houses, the steel is often sound but its connections to the framing need attention; on brick, it's the anchors in the masonry.",
+          "We've worked in Cambridge on railings as well as stairs: an exterior steel railing that we removed, repaired, painted and reinstalled with new anchors. That job is in our [railing restoration](/building-restoration/railing-restoration) records.",
         ],
         aside: { key: "fire-escape-two-level-rear-stair", alt: "Two-level black steel rear stair and landing at a brick building" },
       },
@@ -148,7 +149,7 @@ export const CITY_PAGES: SeoPage[] = [
       { q: "My building is in a Cambridge historic district. Do repairs need approval?", a: "All exterior changes in Cambridge historic districts are reviewed. Repairs done in kind can qualify for a Certificate of Non-Applicability, which staff often issue on the spot. Check with the Historical Commission first." },
       { q: "How far is your shop from Cambridge?", a: "Our shop is at 69 Norman St, Unit 20 in Everett, a short drive from Cambridge." },
     ],
-    related: [FE_LINKS.inspection, FE_LINKS.repair, FE_LINKS.painting, { href: "/building-restoration/railing-restoration", label: "Railing restoration", text: "Railings removed, repaired and reinstalled." }, { href: "/fire-escape/somerville", label: "Fire escapes in Somerville", text: "Next door to Cambridge." }, { href: "/fire-escape/boston", label: "Fire escapes in Boston", text: "Boston's permits and affidavit." }],
+    related: [FE_LINKS.inspection, FE_LINKS.repair, FE_LINKS.painting, { href: "/building-restoration/railing-restoration", label: "Railing restoration", text: "Including our Cambridge railing job." }, { href: "/fire-escape/somerville", label: "Fire escapes in Somerville", text: "Next door to Cambridge." }, { href: "/fire-escape/boston", label: "Fire escapes in Boston", text: "Boston's permits and affidavit." }],
     form: { variant: "fire-escape", heading: "Get a Cambridge fire escape quote" },
   },
 
@@ -243,6 +244,7 @@ export const CITY_PAGES: SeoPage[] = [
         h2: "What we usually fix before an inspection",
         body: [
           "Loose handrails and guards on rear stairs and porches, rusted stair stringers and landings, missing pickets, and fire escape platforms and ladders that haven't been looked at in years. Most of it is repair, done with parts made in our shop.",
+          "We're working on the North Shore now: two fire escapes in Peabody are on our schedule to be restored, with new members, treads and railings where needed, then primer and paint.",
         ],
         aside: { key: "egress-stair-two-landings-brick", alt: "Black steel stair with two landings beside a brick building" },
       },
@@ -251,7 +253,7 @@ export const CITY_PAGES: SeoPage[] = [
     faqs: [
       { q: "Does Lynn inspect rental porches and stairs?", a: "Yes. Lynn's rental inspection program runs every five years and its checklist covers exterior porches, handrails, steps and egress." },
       { q: "Is that the same as the fire escape certification?", a: "No. The fire escape certification comes from the State Building Code. The rental inspection is Lynn's own program. A building with fire escapes may need both." },
-      { q: "Do you work in Peabody, Salem and Swampscott?", a: "Yes. We work across the North Shore from our shop in Everett." },
+      { q: "Do you work in Peabody, Salem and Swampscott?", a: "Yes. We work across the North Shore; two Peabody fire escapes are on our schedule now." },
     ],
     related: [FE_LINKS.inspection, FE_LINKS.repair, { href: "/north-shore", label: "North Shore", text: "Our North Shore service page." }, { href: "/exterior-railing", label: "Exterior railings", text: "New porch and stair railings." }, FE_LINKS.painting, { href: "/fire-escape/boston", label: "Fire escapes in Boston", text: "Boston's permits and affidavit." }],
     form: { variant: "fire-escape", heading: "Get a Lynn fire escape quote" },

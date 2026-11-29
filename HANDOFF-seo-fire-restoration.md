@@ -14,7 +14,7 @@ Full page list, owner questions and Lighthouse numbers: `~/laptop-briefs/kiw-seo
 ## How to test
 ```
 pnpm install && pnpm build && pnpm start
-npx vitest run src/components/seo src/lib/seo-pages     # 39 tests
+npx vitest run src/components/seo src/lib/seo-pages     # 40 tests
 ```
 Repo-wide: `vitest run src` = 1685 pass; 11 fail in the shop laser tests (`src/lib/shop/laser/client.test.ts`, `LaserControl.test.tsx`), which fail the same way on origin/main. `pnpm lint` has 12 pre-existing errors in shop files; new files lint clean.
 
@@ -22,15 +22,14 @@ Repo-wide: `vitest run src` = 1685 pass; 11 fail in the shop laser tests (`src/l
 `node scripts/indexnow-fire-restoration.mjs --dry`, then without `--dry`. Resubmit the sitemap in Search Console.
 
 ## Owner answers applied (11/29)
-- **Job notes hidden:** `SHOW_JOB_NOTES = false` in `src/lib/seo-pages/job-notes.ts` (applied in `index.ts`). The data and renderer stay; set it to true to show them. Prose and FAQs no longer refer to specific jobs.
+- **Job notes shown (owner: "Yes, we can mention jobs by town"):** `SHOW_JOB_NOTES = true` in `src/lib/seo-pages/job-notes.ts` (applied in `index.ts`). The job-by-town mentions in prose and FAQs are restored (Boston replica fence and bay window, Westwood, Cambridge railing, Peabody fire escapes): town and scope only, never client names. Set the flag to false to hide the "cases" sections; the prose would then need rewording again.
 - **No lead-safe license text** (sections, FAQ, descriptions, source links removed).
 - **"King Iron Works is a licensed fire escape installer."** on /fire-escape, /fire-escape/inspection-certification and /fire-escape/boston; Boston's official certifier wording kept.
 - **Sandblasting, galvanizing and powder coating** are described as services KIW offers, with nothing about in-house vs outsourced.
 - **Name, address, phone, URL consistency:** King Iron Works (not "Kings Ironworks"), 69 Norman St, Unit 20, (617) 404-2589 (/staircases showed (617) 300-3530), non-www canonicals.
 - **Site-wide:** veteran-owned and the 10% military discount removed; since 2004; 25+ years. "1,000+" kept.
 - `<main>` landmark added to the SEO page template (Lighthouse 13.6 a11y).
-- Tests added: no job-note sections and the flag code path still works; no lead, license, veteran or job wording; licensed-installer sentence; Unit 20. `npx vitest run src/lib/seo-pages src/components/seo` = 39 pass. `npx next build` passes. Lighthouse on the 15 pages: SEO 100, A11y 100, Perf 97–98, Best Practices 73 (site-wide Google Ads cookies and a localhost 403).
+- Tests: job notes show, every case place is a town, and the flag can still hide them; job-by-town text present; no lead, license or veteran wording; licensed-installer sentence; Unit 20. `npx vitest run src/lib/seo-pages src/components/seo` = 40 pass. `npx next build` passes. Lighthouse 13.6 (mobile) on the 15 pages: SEO 100, A11y 100, Perf 100, Best Practices 77 (site-wide Google Ads cookies and a localhost 403).
 
 ## Left / decisions
-- Job notes: waiting on the owner (flag above).
 - creationfireescapes.com shares the building; no change beyond the name, address and phone consistency above.
